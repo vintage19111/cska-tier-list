@@ -1,0 +1,2185 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    
+<script type="text/javascript" data-description="sourcepoint stub code">
+    !function () { var e = function () { var e, t = "__tcfapiLocator", a = [], n = window; for (; n;) { try { if (n.frames[t]) { e = n; break } } catch (e) { } if (n === window.top) break; n = n.parent } e || (!function e() { var a = n.document, r = !!n.frames[t]; if (!r) if (a.body) { var i = a.createElement("iframe"); i.style.cssText = "display:none", i.name = t, a.body.appendChild(i) } else setTimeout(e, 5); return !r }(), n.__tcfapi = function () { for (var e, t = arguments.length, n = new Array(t), r = 0; r < t; r++)n[r] = arguments[r]; if (!n.length) return a; if ("setGdprApplies" === n[0]) n.length > 3 && 2 === parseInt(n[1], 10) && "boolean" == typeof n[3] && (e = n[3], "function" == typeof n[2] && n[2]("set", !0)); else if ("ping" === n[0]) { var i = { gdprApplies: e, cmpLoaded: !1, cmpStatus: "stub" }; "function" == typeof n[2] && n[2](i) } else a.push(n) }, n.addEventListener("message", (function (e) { var t = "string" == typeof e.data, a = {}; try { a = t ? JSON.parse(e.data) : e.data } catch (e) { } var n = a.__tcfapiCall; n && window.__tcfapi(n.command, n.version, (function (a, r) { var i = { __tcfapiReturn: { returnValue: a, success: r, callId: n.callId } }; t && (i = JSON.stringify(i)), e.source.postMessage(i, "*") }), n.parameter) }), !1)) }; "undefined" != typeof module ? module.exports = e : e() }();
+</script>
+<script data-description="sourcepoint configuration">
+window._sp_ = {
+    config: {"accountId":1254,"propertyId":24821,"gdpr":{"consentLanguage":"ru","targetingParams":{"acps":"false"}},"baseEndpoint":"https://cdn.privacy-mgmt.com","isSPA":true,"cpPropertyId":"16cfe206"}}
+</script>
+<script src="https://cdn.privacy-mgmt.com/wrapperMessagingWithoutDetection.js" async></script>
+<script type="text/javascript" data-description="contentpass integration">
+    (function() {
+        var cpBaseUrl = 'https://cp.transfermarkt.world';
+        var cpController = cpBaseUrl + '/now.js';
+        var cpPropertyId = '16cfe206';
+
+        !function(C,o,n,t,P,a,s){C['CPObject']=n;C[n]||(C[n]=function(){
+        (C[n].q=C[n].q||[]).push(arguments)});C[n].l=+new Date;a=o.createElement(t);
+        s=o.getElementsByTagName(t)[0];a.src=P;s.parentNode.insertBefore(a,s)}
+        (window,document,'cp','script',cpController);
+
+        !function(C,o,n,t,P){if(!C[n].patched){cp('extension','authenticate');P=C[n].q.push;
+        C[n].q.push=function(a){if(a[0]==='authenticate'){if((o['cookie']||'').indexOf('_cpauthhint=')===-1&&
+        !(C['localStorage']||{})['_cpuser']&&C.location.href.toLowerCase().indexOf('cpauthenticated')===-1){
+        t={isLoggedIn:function(){return false;},hasValidSubscription:function(){return false;}};
+        (typeof a[1]==='function'&&a[1](null,t));C[n].afp=true;P.apply(C[n].q,[['authenticate',null]]);
+        return t;}}P.apply(C[n].q,[a]);}}}
+        (window,document,'cp',false);
+
+        cp('create', cpPropertyId, {
+        baseUrl: cpBaseUrl
+        });
+
+        cp('render', {
+        onFullConsent: function() {
+            console.log('[DEMO] onFullConsent');
+        }
+        })
+    })()
+</script>
+
+<script type="text/javascript" data-description="contentpass sourcepoint fast path">
+(function () {
+    cp('authenticate', function(err, user) {
+        if (err || (!user.isLoggedIn() && !user.hasValidSubscription())) {
+        // console.log('[SPCP] Taking fast path');
+        (function spExecMsg() {
+            if (window._sp_ && window._sp_.executeMessaging) {
+            if (!window._sp_.config.isSPA) {
+                // console.warn('[SPCP] Sourcepoint not in SPA mode!');
+            } else if (window._sp_.version) {
+                // console.log('[SPCP] Sourcepoint already running');
+            } else {
+                // console.log('[SPCP] Starting Sourcepoint');
+                window._sp_.executeMessaging();
+            }
+            } else {
+            // console.log('[SPCP] Sourcepoint not loaded yet. Retrying.');
+            setTimeout(spExecMsg, 10);
+            }
+        })();
+        }
+    });
+    })();
+</script>
+    <meta charset="utf-8" />
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="shortcut icon" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="shortcut icon" sizes="192x192" href="/android-chrome-192x192.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0, user-scalable=no" />
+<meta name="keywords" content="ЦСКА Москва,Россия" />
+<meta name="description" content="Обзор клуба ЦСКА Москва: краткий обзор состава команды со всеми игроками и информацией сезона Общая статистика текущего сезона." />
+<meta property="og:type" content="article" />
+<meta property="og:image" content="https://tmsi.akamaized.net/tm_logo.png" />
+<meta property="og:description" content="" />
+<meta property="og:title" content="ЦСКА Москва - Расширенный состав 26/27" />
+<meta property="twitter:title" content="ЦСКА Москва - Расширенный состав 26/27" />
+<meta property="og:url" content="https://www.transfermarkt.world/cska-moskva/kader/verein/2410" />
+<link hreflang="de" rel="alternate" href="https://www.transfermarkt.de/cska-moskva/kader/verein/2410" />
+<link hreflang="de-LU" rel="alternate" href="https://www.transfermarkt.de/cska-moskva/kader/verein/2410" />
+<link hreflang="de-AT" rel="alternate" href="https://www.transfermarkt.at/cska-moskva/kader/verein/2410" />
+<link hreflang="de-CH" rel="alternate" href="https://www.transfermarkt.ch/cska-moskva/kader/verein/2410" />
+<link hreflang="tr" rel="alternate" href="https://www.transfermarkt.com.tr/cska-moskva/kader/verein/2410" />
+<link hreflang="it-CH" rel="alternate" href="https://www.transfermarkt.it/cska-moskva/kader/verein/2410" />
+<link hreflang="it" rel="alternate" href="https://www.transfermarkt.it/cska-moskva/kader/verein/2410" />
+<link hreflang="pl" rel="alternate" href="https://www.transfermarkt.pl/cska-moskva/kader/verein/2410" />
+<link hreflang="en-GB" rel="alternate" href="https://www.transfermarkt.co.uk/cska-moskva/kader/verein/2410" />
+<link hreflang="en-IE" rel="alternate" href="https://www.transfermarkt.co.uk/cska-moskva/kader/verein/2410" />
+<link hreflang="es" rel="alternate" href="https://www.transfermarkt.es/cska-moskva/kader/verein/2410" />
+<link hreflang="es-ES" rel="alternate" href="https://www.transfermarkt.es/cska-moskva/kader/verein/2410" />
+<link hreflang="es-CL" rel="alternate" href="https://www.transfermarkt.es/cska-moskva/kader/verein/2410" />
+<link hreflang="es-VE" rel="alternate" href="https://www.transfermarkt.es/cska-moskva/kader/verein/2410" />
+<link hreflang="es-EC" rel="alternate" href="https://www.transfermarkt.es/cska-moskva/kader/verein/2410" />
+<link hreflang="es-CU" rel="alternate" href="https://www.transfermarkt.es/cska-moskva/kader/verein/2410" />
+<link hreflang="nl" rel="alternate" href="https://www.transfermarkt.nl/cska-moskva/kader/verein/2410" />
+<link hreflang="pt" rel="alternate" href="https://www.transfermarkt.pt/cska-moskva/kader/verein/2410" />
+<link hreflang="ru" rel="alternate" href="https://www.transfermarkt.world/cska-moskva/kader/verein/2410" />
+<link hreflang="fr-CH" rel="alternate" href="https://www.transfermarkt.fr/cska-moskva/kader/verein/2410" />
+<link hreflang="fr" rel="alternate" href="https://www.transfermarkt.fr/cska-moskva/kader/verein/2410" />
+<link hreflang="fr-CA" rel="alternate" href="https://www.transfermarkt.fr/cska-moskva/kader/verein/2410" />
+<link hreflang="fr-CI" rel="alternate" href="https://www.transfermarkt.fr/cska-moskva/kader/verein/2410" />
+<link hreflang="fr-LU" rel="alternate" href="https://www.transfermarkt.fr/cska-moskva/kader/verein/2410" />
+<link hreflang="fr-BE" rel="alternate" href="https://www.transfermarkt.fr/cska-moskva/kader/verein/2410" />
+<link hreflang="pt-BR" rel="alternate" href="https://www.transfermarkt.com.br/cska-moskva/kader/verein/2410" />
+<link hreflang="en-US" rel="alternate" href="https://www.transfermarkt.us/cska-moskva/kader/verein/2410" />
+<link hreflang="en-CA" rel="alternate" href="https://www.transfermarkt.us/cska-moskva/kader/verein/2410" />
+<link hreflang="en-IN" rel="alternate" href="https://www.transfermarkt.co.in/cska-moskva/kader/verein/2410" />
+<link hreflang="en-ZA" rel="alternate" href="https://www.transfermarkt.co.za/cska-moskva/kader/verein/2410" />
+<link hreflang="x-default" rel="alternate" href="https://www.transfermarkt.com/cska-moskva/kader/verein/2410" />
+<link hreflang="en" rel="alternate" href="https://www.transfermarkt.com/cska-moskva/kader/verein/2410" />
+<link hreflang="nl-BE" rel="alternate" href="https://www.transfermarkt.be/cska-moskva/kader/verein/2410" />
+<link hreflang="ro" rel="alternate" href="https://www.transfermarkt.ro/cska-moskva/kader/verein/2410" />
+<link hreflang="el-GR" rel="alternate" href="https://www.transfermarkt.gr/cska-moskva/kader/verein/2410" />
+<link hreflang="ko-KR" rel="alternate" href="https://www.transfermarkt.co.kr/cska-moskva/kader/verein/2410" />
+<link hreflang="es-AR" rel="alternate" href="https://www.transfermarkt.com.ar/cska-moskva/kader/verein/2410" />
+<link hreflang="es-MX" rel="alternate" href="https://www.transfermarkt.mx/cska-moskva/kader/verein/2410" />
+<link hreflang="es-CO" rel="alternate" href="https://www.transfermarkt.co/cska-moskva/kader/verein/2410" />
+<link hreflang="es-PE" rel="alternate" href="https://www.transfermarkt.pe/cska-moskva/kader/verein/2410" />
+<link hreflang="ja" rel="alternate" href="https://www.transfermarkt.jp/cska-moskva/kader/verein/2410" />
+<link hreflang="id" rel="alternate" href="https://www.transfermarkt.co.id/cska-moskva/kader/verein/2410" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-main.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/css/stylesheets/main_desktop.css?lm=1798459342" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-discover.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-button-list.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-link-list.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-print.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/css/stylesheets/vereinsseite.css?lm=1798459342" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-statistics.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-game-report.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-chosen.min.css?lm=1798459882" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/css/stylesheets/main.css?lm=1798459342" />
+<link rel="stylesheet" type="text/css" href="https://tmssl.akamaized.net/styles/tm-club-profile.min.css?lm=1798459882" />
+<style type="text/css">
+/*<![CDATA[*/
+
+                .ad-placement-background {
+                    background: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODk2IDgwNyI+CiAgPHBhdGggZD0iTTEwNTYuMyA1MzIuNGMwLTE3LjEtMTUuMy0yOS4yLTMyLTMzLjktMTEuNS0zLjItNjUuNi0xMC42LTExNi45IDAtMTQuNiAzLTYxLjUgMTkuNy02MC43IDM4LjQuNSAxMC42IDE4LjQgMTEuOSAyNS43IDExLjkgMzguNyAwIDQ5LjEtMjIuNyA4Mi42LTIyLjdzMjcuMi0xLjQgMjcuMiAxNC44LTMzLjMgMjEuNS0zNy4yIDIyYy0xNy40IDIuNC04NC42IDEyLjQtMTA4LjYgMjUuMy0zNi40IDE5LjUtNDcgNDAuNi00NyA1Mi42IDAgMzcuNyA1MC43IDQwLjYgNzEuNyA0MC42IDMxLjQgMCA0NS42LTEwLjkgNzEuNy0xMC45czMyLjYgNi41IDQyIDYuOWM3LjMuMyAxMy45LTEuNCAxOS45LTMuMyAxNy4yLTUuNSAxOC4yLTIzLjEgMjMuMy0zNC42IDExLjEtMjUuNSAyMS42LTUxLjMgMzEuMS03Ny4yIDMuNC05LjkgNy4zLTE5LjggNy4zLTI5LjlabS0xNDQuOCAxMDljLTYuNyAxLjUtOS44IDIuMS0xNy40IDIuNC04LjUuMy0yNi43LTMuNS0yNi43LTE1LjMgMC0yNC40IDYzLjUtMzMuMiA3Mi43LTMzLjIgMTEuMi0uNCAxOC4zIDIuNyAxOC4zIDkuOSAwIDIwLjgtNDQuNiAzNS43LTQ2LjkgMzYuMlpNNzkzLjkgNTA3LjVjLTQ0LjctMjcuOS0xMDcuMiA1LTEzMC41IDUtMzEuOCAwLTMwLjctMTIuOC02NC44LTE1LTY5LTQuMS05MCAxMi4yLTEwNS4yIDEyLjJzLTkuMy04LjMtMjEuNS02LjdjLTEzLjMgMi4yLTE1LjUgNS0xOS4xIDEwLTQuNSA2LjMtNTMuNSAxMzguOC01Ni41IDE0Ni4xLTExLjEgMjYuMyA1NS43IDI5LjUgNzAuOCA4LjcgMzkuNy01NC45IDMwLjktMTE0LjIgODAuOS0xMjMuOSAxMS44LTIuMyAyMi4zLTIuNiAzMC40IDkuMWwuNC44YzcuMiAxMy4zLTUuNCAzOS44LTEzLjggNjAuNS00LjEgMTAtMTYuNiA0Mi43LTE1LjUgNTQgMS45IDIxLjEgNjYuOCAxNC4xIDc1LjYtMi4xIDE5LjMtMzUuNiAyMy4xLTk2LjkgNDQuMS0xMTMuNCAyNS42LTIwIDQ5LjItNC43IDUxLjMgNC41IDQuMiAxOC4yLTEzLjUgNTIuNy0yMyA3Mi44LTEzLjQgMjguNS03LjMgNTEuMSAyNyA1MS4yIDExLjQgMCAyNy00LjQgMzMuNy0xNC4xIDUuNy04LjMgMTQuNS0zMS42IDI3LjQtNjYuNSAxNC4xLTM4LjEgMjkuMi04MCA4LjMtOTMuMVpNMTIzNSA1MTQuMmMtMS40LTExLTEyLTE1LjYtMjEuMS0xNS4yLTYuNC4yLTE4LjggNS4yLTI4LjYgNS4yLTEwLjcgMC0xNS4yLTIuMS0yOS43LTQuNy0xNy41LTMuMi0zMy4yLTIuNi00My43IDAtMTYuMiA0LTI4LjcgMjAtMzIuMSAzMi44LTUuOCAyMS0xNi42IDQyLjQtMjQuNyA2My4zLTguNyAyMi41LTIzLjcgNjIuMi0yNC40IDcwLjEtLjYgNi45IDcuMiAxNS43IDE1LjIgMTUuNyAwIDAgMzEgLjMgMzcuMS0uMiAyNS0yLjIgMzQuNi0zNi4yIDQwLjMtNTAuNiA0LjctMTEuNyA5LjUtMjQgMTQuMi0zNS42IDMuMS03LjcgNy4zLTE5LjEgMTYuMS0yNy4zIDE3LjItMTYgMzcuNi0xNiA1Ni4zLTIwLjggMTYuOS00LjQgMjYuOC0xOSAyNS4yLTMyLjZaIiBmaWxsPSIjZDdkN2Q3Ii8+CiAgPHBhdGggZD0iTTM3LjcgNDEuOXY3MjEuN2gxODA5LjhWNDEuOUgzNy43Wm0xNzg5LjEgNzAxSDU4LjNWNjIuNWgxNzY4LjV2NjgwLjRaIiBmaWxsPSIjZDdkN2Q3Ii8+CiAgPHBhdGggZD0iTTE2MzIuNCA0OTUuOGMtNy44LTMuMS0xNS4yLTYuMi0xMy42LTE0LjIgMy0xNC41IDQuMy0yNC4zLjctMzAuNC0zLjYtNi0xMi4yLTguMy0yOC45LTcuOC0yNi43LjgtMzYuMiA3LjktNDIgMTcuMS01LjkgOS4xLTguMiAyMC4zLTIwLjQgMjkuMi03LjUgNS40LTE1LjkgNy45LTIzIDExLjItNy4xIDMuMy0xNC44IDguOC0xNC44IDE2LjMuMSA4LjQgNSAxMC45IDEwLjEgMTMuOCA1IDIuOSAxMC4yIDUuMyAxMC43IDEwLjguMyAxNi42LTcuOCAzNS43LTE2IDU0LjYtOC4zIDE4LjgtMTYuNyAzNy4zLTE2LjkgNTIuOC0xLjYgMzYuOSA0Ni43IDMxLjkgNTguMSAzMiAxNi4yLS4yIDU3LjkgMi40IDU4LjYtMjkuOCAwLTktNy43LTEyLTE1LjItMTUuMi03LjUtMy4zLTE0LjgtNi44LTE0LjEtMTYuOS4zLTMuNCA1LjQtMTguNSAxMS0zMy44IDUuNi0xNS4zIDExLjctMzAuNiAxMy45LTM0LjMgNi4yLTEwLjQgMjAuOC0xNS40IDMzLjgtMjAuNCAxMy01IDI0LjQtMTAgMjQuNC0yMC40cy04LjMtMTEuMy0xNi4xLTE0LjVaTTE0MDcuOSA1MDkuNmMtMTMuOCA1LTc3LjUgNDktODguMiAzNC41LTguMy0xNC4xIDMxLjctNzguMyAyNS44LTkwLjgtNy45LTE2LjYtNDQuMi05LTUyLjUtNS0xNS4xIDcuMy0yMC4xIDI0LjgtMjUuNyAzOC44LTEwLjcgMjYuOC02NS42IDE2Ny44LTY4LjkgMTc4LjMtNS42IDE3LjkgNTQuNyAzMCA3NC44LTE2LjcgNi4zLTE0LjUgMjQuNi0zMi4zIDQwLjktMzIuMyAzMS45IDAgMjYuNyA2My43IDcwLjQgNjQuNyA0LjggMCAyMy41LjUgMzYuNy01LjcgMjMuNC0xMS4xLTI4LTc2LjUtMjgtOTYuNnM4Ni44LTU3LjEgNzkuNi02Ny43Yy05LjItMTMuNS00Ny45LTcuNy02NS0xLjVaIiBmaWxsPSIjZDdkN2Q3Ii8+CiAgPHBhdGggZD0iTTMzMC41IDQxMS43WiIgZmlsbD0iI2I0MTAxZiIvPgogIDxwYXRoIGQ9Ik0xNDI0LjQgMjUyLjZoNDAuM2M0LjIgMCAzMiAwIDMxLjMtMTYuOC0uNi0xMy41LTE4LjctMTcuNS0zMy44LTE3LjYtMTIuOS0uMi01NC4yIDYuNS01NC4yIDIzLjZzNS42IDkuOSAxNi41IDEwLjlaTTU3My40IDI4Mi44Yy05LjIgMC03Mi43IDguOC03Mi43IDMzLjJzMTguMiAxNS43IDI2LjcgMTUuM2M3LjYtLjMgMTAuNy0uOSAxNy40LTIuMyAyLjMtLjUgNDYuOS0xNS40IDQ2LjktMzYuMnMtNy4xLTEwLjMtMTguMy05LjlaIiBmaWxsPSIjZDdkN2Q3Ii8+CiAgPHBhdGggZmlsbD0iI2FmMjAwOSIgZD0iTTM0MC40IDc1NC4xeiIvPgogIDxwYXRoIGQ9Ik0zNzcuMiA3MDYuOGMtNi0yMS42LTI1LjktMzYuMS00OC4zLTM1LjItMy44LjEtNy41LjctMTEuMSAxLjctMjUuNiA3LjItNDAuNiAzMy45LTMzLjQgNTkuNSA2LjEgMjEuNiAyNS45IDM2LjEgNDguMyAzNS4yIDMuOC0uMiA3LjUtLjcgMTEuMS0xLjggMTIuNC0zLjUgMjIuNy0xMS42IDI5LTIyLjggNi4zLTExLjIgNy45LTI0LjIgNC40LTM2LjdabS0xNS40IDMwLjVjLTQuNyA4LjMtMTIuMyAxNC4zLTIxLjQgMTYuOC0yLjcuOC01LjUgMS4yLTguMiAxLjNoLTEuNGMtMTYgMC0yOS45LTEwLjUtMzQuMy0yNi0uOS0zLjItMS4zLTYuNC0xLjMtOS42IDAtMTUuNiAxMC4zLTI5LjkgMjYtMzQuMyAyLjctLjcgNS41LTEuMiA4LjItMS4zaDEuNGMxNS45IDAgMjkuOSAxMC41IDM0LjIgMjYgLjkgMy4yIDEuMyA2LjQgMS4zIDkuNiAwIDYtMS42IDEyLTQuNiAxNy40WiIgZmlsbD0iI2Q3ZDdkNyIvPgogIDxwYXRoIGZpbGw9IiNhZjIwMDkiIGQ9Ik0zMjEuMiA2ODUuNXpNMzMwLjQgMzA4LjV6TTMyMy4yIDMwOS43eiIvPgogIDxwYXRoIGQ9Ik0xODA2LjggODEuOEg3OC4zVjQwNmgxNjZjLTM3LjkgMTYuNS03OC4yIDM0LjEtOTEuOCA0MC0xNC40IDYuMS0yMi4xIDIyLjEtMTcuOSAzNy4yIDMuOCAxMy40IDE2LjEgMjIuOCAzMCAyMi44aDEuMmMyLjQgMCA0LjgtLjUgNy4yLTEuMSAxLS4zIDIuMi0uNiAzLjUtMS4xaC4zYzAtLjEgNjgtMzAuOCA2OC0zMC44bC05LjIgMjIuOEwxOTMuOSA1OThsLS4yLjVjLTIuMiA2LjItMi41IDEyLjgtLjcgMTkgMy44IDEzLjYgMTUuOCAyMi44IDI5LjkgMjIuOGgxLjJjLjcgMCAxLjUgMCAyLjEtLjJsLTM0LjQgODQuN3MtMTMuNyAyOC45IDE0LjUgNDEuMWMzMy4xIDE0LjMgNDMuNi0xOC40IDQzLjYtMTguNGw4MC44LTE5OC44IDQxLjItMTAxLjUgMTQuNCA1LjgtMTQuMiAzNC45LTEgMi43LS4yLjljLTEuMiA1LjEtMS4xIDEwLjUuMyAxNS42IDMuOCAxMy40IDE2LjEgMjIuOCAzMCAyMi44aDEuMWMyIDAgNS0uMyA4LjEtMS40IDEwLjctMy43IDE2LjMtOS4yIDIwLjYtMjAuNWwyNS4zLTYyLjJjMi4yLTUuNCA0LTExLjUgMS43LTE5LjQtMi40LTguNy03LjctMTUuMS0xNS0xOC4xbC0uNC0uMmMtLjUtLjItMS4yLS41LTItLjhsLTMuMi0xLjNoMTM2OS40VjgxLjhaTTM0Mi4zIDE4Ni45YzEwLjUtMi42IDI2LjItMy4yIDQzLjcgMCAxNC41IDIuNiAxOSA0LjcgMjkuNyA0LjcgOS44IDAgMjUuNS00LjggMzEuOS00LjkgOC42LS4xIDIxLjUgMi42IDIxLjUgMTQuM3MtMTUuMSAzMC40LTI5IDMzLjdjLTE4LjggNC42LTM5IDQuMy01Ni4xIDIwLjMtOC44IDguMi0xMyAxOS42LTE2LjEgMjcuMy0zIDcuNS02LjEgMTUuMy05LjIgMjMtNS42LTQuNC0xMi4zLTcuNS0xOS42LTguNy0uNSAwLTEuMS0uMi0xLjctLjNoLS4yYy0uNSAwLTEtLjEtMS41LS4ySDMzMGMtMi42IDAtNS4yLjQtNy43IDEtLjguMi0xLjcuNC0yLjUuNi0xLjQuNC0yLjguOS00LjEgMS40cy0yLjcgMS4xLTMuOSAxLjhjLS42LjMtMS4zLjctMS45IDEtNi44IDMuOS0xMi41IDkuNi0xNi40IDE2LjYtNC4zIDcuNi02LjIgMTYuMi01LjUgMjQuNy4yIDIuOS43IDUuOCAxLjUgOC42LjIuOC41IDEuNS43IDIuMyAwIC4yLjEuMy4yLjUuMi42LjQgMS4yLjcgMS44IDAgLjEuMS4yLjIuNGwuOSAyLjFjMS44IDMuNyA0LjEgNy4yIDYuOCAxMC4yaC0yMi43Yy04IDAtMTUuOC04LjgtMTUuMi0xNS43LjctNy45IDE1LjgtNDcuNSAyNC40LTcwLjEgOC0yMC45IDE4LjktNDIuMyAyNC43LTYzLjMgMy41LTEyLjcgMTUuOS0yOC44IDMyLjEtMzIuOFptMjAuNiAxNTIuOWMwIDEzLjctOSAyNi4zLTIyLjggMzAuMS0yLjQuNy00LjggMS03LjIgMS4xaC0xLjNjLTE0IDAtMjYuMy05LjItMzAuMS0yMi44LS44LTIuOC0xLjItNS42LTEuMi04LjQgMC0xMy43IDktMjYuMyAyMi44LTMwLjEgMi4zLS43IDQuOC0xIDcuMi0xLjFoMS4zYzE0IDAgMjYuMiA5LjMgMzAgMjIuOS44IDIuOCAxLjIgNS42IDEuMiA4LjRabS0xNzUuNCAyOWMtMTEuNC0uMS01OS43IDQuOS01OC4xLTMyIC4yLTE1LjQgOC42LTMzLjkgMTYuOS01Mi44IDguMy0xOC44IDE2LjQtMzcuOSAxNi01NC42LS41LTUuNi01LjctOC0xMC43LTEwLjgtNS0yLjktMTAtNS40LTEwLjEtMTMuOCAwLTcuNSA3LjYtMTMgMTQuNy0xNi4zIDcuMS0zLjMgMTUuNi01LjggMjMtMTEuMiAxMi4zLTguOSAxNC42LTIwLjEgMjAuNC0yOS4yIDUuOS05LjEgMTUuMy0xNi4yIDQyLjEtMTcuMSAxNi44LS41IDI1LjMgMS43IDI4LjkgNy44IDMuNiA2IDIuMyAxNS44LS43IDMwLjQtMS42IDggNS44IDExLjEgMTMuNiAxNC4yIDcuOCAzLjIgMTYuMSA2LjMgMTYuMSAxNC41cy0xMS40IDE1LjUtMjQuNCAyMC40Yy0xMyA1LTI3LjUgOS45LTMzLjggMjAuNC0yLjIgMy43LTguMyAxOS0xMy45IDM0LjMtNS42IDE1LjMtMTAuOCAzMC40LTExIDMzLjgtLjcgMTAuMSA2LjYgMTMuNiAxNC4xIDE2LjkgNy41IDMuMyAxNS4yIDYuMyAxNS4yIDE1LjItLjcgMzIuMi00Mi4zIDI5LjctNTguNiAyOS44Wm0zNiAyNTguOGgtLjhjLTguMyAwLTE1LjYtNS41LTE3LjgtMTMuNi0uNS0xLjctLjctMy4zLS43LTUgMC0yLjEuNC00LjMgMS4xLTYuM3MzNy05MC42IDM3LTkwLjZsMzQuMSAxMy45LTM2LjcgOTAuMmMtMi4yIDUuMi02LjcgOS4xLTEyLjIgMTAuNy0xLjMuNC0yLjQuNy00IC44Wm0xNC40IDExNS4zYy0yLjUgNi4xLTYuNiAxMC40LTEyLjcgMTIuMS0xLjQuNC0yLjkuNi00LjMuN2gtLjhjLTguMyAwLTE1LjEtNS40LTE3LjQtMTMuNC0uNS0xLjctLjctMy40LS43LTUuMSAwLTEuNS4yLTMgLjYtNC41cy4zLTEuMy4zLTEuM2wuNy0yIDgxLjItMTk5LjkgMzQuMSAxMy45LTgxIDE5OS41Wk00MzguNCA0MjBjMi4xLjkgMy44IDIuMyA1IDQuMSAxLjIgMS43IDIuMSAzLjcgMi42IDUuNy40IDEuMy42IDIuNi42IDMuOCAwIDIuMy0uNyA0LjYtMS44IDcuNGwtMjUuNCA2Mi40Yy0xLjQgMy44LTIuOCA2LjUtNC44IDguNi0yIDIuMS00LjYgMy40LTguMSA0LjYtMS41LjUtMyAuNy00LjQuN2gtLjhjLTguNCAwLTE1LjctNS41LTE3LjktMTMuNi0uNS0xLjYtLjctMy4zLS43LTVzLjItMi45LjUtNC4zdi0uMmwuNy0xLjggMTguOC00Ni4zLTM3LjYtMTUuMy00MS4yIDEwMS41LTc1LjctMzAuOC0xLjEtLjUgMjEuMy01Mi42LTk2LjMgNDMuNWMtLjguMy0xLjUuNS0yLjIuNy0xLjQuNC0yLjguNi00LjMuN2gtLjhjLTguMyAwLTE1LjctNS41LTE3LjktMTMuNi0uNS0xLjctLjctMy40LS43LTUgMC03LjMgNC40LTE0LjIgMTEuNC0xNy4yIDI0LjctMTAuNyAxMzUuNS01OSAxNjMuMi03MS4xIDQtMS43IDYuMi0yLjcgNi4zLTIuNyAzLjMtMS40IDYuOC0yLjEgMTAuMi0yLjJoMS4yYzQgMCA3LjIuOCAxMS42IDIuNnM4Ni4zIDM1LjEgODYuMyAzNS4xYy43LjIgMS40LjYgMi4xLjlabTE4OS41LTU4LjRjLTYgMS45LTEyLjYgMy43LTE5LjkgMy4zLTkuNS0uNC0zOS42LTYuOS00Mi02LjktMjYuMSAwLTQwLjMgMTAuOS03MS43IDEwLjlzLTcxLjctMi44LTcxLjctNDAuNiAxMC42LTMzLjEgNDctNTIuNmMyNC0xMi45IDkxLjItMjIuOSAxMDguNi0yNS4zIDMuOS0uNSAzNy4yLTMuMSAzNy4yLTIycy0yMS43LTE0LjktMjcuMi0xNC45Yy0zMy41IDAtNDMuOSAyMi44LTgyLjYgMjIuOHMtMjUuMi0xLjItMjUuNy0xMS45Yy0uOC0xOC42IDQ2LjEtMzUuMyA2MC43LTM4LjMgNTEuMy0xMC42IDEwNS41LTMuMiAxMTYuOSAwIDE2LjcgNC42IDMyIDE2LjggMzIgMzMuOXMtMy45IDIwLTcuMyAyOS45Yy05LjQgMjYtMTkuOSA1MS43LTMxIDc3LjItNS4xIDExLjUtNi4xIDI5LTIzLjMgMzQuNVptMjE2LjYgNy4xYy05LjEgMC0yOS4yIDEuNC0yOS4xLTE0LjcgMC0xMC4zIDM1LjYtODQuNSAzNS42LTEwNC40cy0xNi4yLTIyLjMtMjguMi0yMi4zYy0yOC42IDAtNTEuMSAyMC4yLTYzLjIgNTYuMS02LjcgMjAtMjMuMiA1OS43LTI4IDY2LjktMTAuNSAxNS41LTI3IDE4LjYtNDAuOCAxOC42cy0yOC42LS4yLTI4LjYtMTcuMyAyMy45LTY0LjYgMjcuMy03Mi41YzUuNy0xMy41IDE0LjMtMzcuNiAyMC4xLTUxLjYgMTMuNy0zMy40IDE4LjYtMzguMiA1Mi0zOC43IDEwLjUtLjEgMjguNSA1LjIgNDUgNC44IDIxLjQtLjUgNDYuOS05LjIgNjguNy04LjkgMTUuOC4yIDU4IC43IDU5LjggMzQuMS45IDE2LTI3LjcgNzYuMy0zNC43IDk0LjktMTguMiA0OC40LTE4LjggNTQuOS01NS45IDU0LjlabTE4Ni43LTEzMy42YzEuMSAyNS42IDEyNC41IDguMyAxMTYuMyA2MC42LTE0LjYgOTIuOC0yMjcuNiA4NS45LTIzNi43IDQyLjQtMi4xLTEwLjIgMTguMi0yNiAzNi4zLTI1LjMgMjQuNiAxIDM3LjEgMTcuNiA2My43IDE3LjZzNTEuNS0yLjQgNTMuMS0yMWMuOS0xMC43LTIwLjUtMTQuNi0zNi41LTE2LjMtMTExLjUtMTEuNC03Ny43LTYwLTcwLTY5LjkgNDUuMS01OC4yIDIwOC40LTUwIDIwOC40LTE3LjJzLTI5LjcgMjcuMS00Ni41IDIyLjNjLTI2LjctNy42LTg5LjMtMjAuNS04OC4xIDYuN1ptMjU0LjIgNWMtNi4zIDEwLjEtOS4zIDIyLjEtMTMuNCAzMi42LTguNiAyMi4xLTE4LjggNDMuMi0yNi4xIDY1LjMtOS4xIDI3LjQtMzEgMzEtNDkuNyAzMXMtMzEuNiAwLTMxLjYtMTUuOSA0MC42LTk1IDQwLjYtMTE0LjgtMjIuMy0xNy40LTIyLjMtMjguMyA4LjYtMTQuMiAxNi43LTE3LjhjOS4xLTQgMjIuOS03LjEgMzAuOS0xOC44IDI2LjktMzkuMSA1NC44LTUwLjggOTQuNC01MC44czQ0LjMgMTEuOCA0NC40IDE1LjdjLjcgMjIuOS0zMy43IDI3LjktNDYuNyAzNS44LTEuNiAxLTMuNyAzLjgtMy43IDYuMiAwIDEwLjEgMjIuOCA3LjIgMjIuOCAyMS44cy0zOC4yIDI0LjEtNDEuOSAyNS40Yy01LjIgMi0xMC43IDYuNy0xNC4zIDEyLjRabTEzMy4xIDkxLjdjMzMuMyAwIDU4LjgtMjUuOCA4My44LTI1LjhzMjguMiA0LjQgMjguMiAxNi44LTMwLjEgMjQuNy0zOC45IDI5LjNjLTE5LjMgMTAuMS04Ny44IDI1LjMtMTMzLjggMTAuNS01OS0xOS02NC4yLTU5LjctMzUuMy0xMDcuOSAzMC44LTUxLjMgOTUtNzMuMiAxNTIuOC03My4yczg2LjYgMTEgOTIuMyA1OS45YzEuOCAxNS41LTIgMjkuMi0xNi44IDM3LjYtMTkuOCAxMS4yLTExNi42IDEtMTQ1LjUgNi4xLTExLjEgMi0yNS4xIDYuOS0yNS4xIDIwLjRzMjMuOSAyNi4zIDM4LjMgMjYuM1ptMzExLjgtOTcuNmMtMTguNyA0LjgtMzkuMSA0LjgtNTYuMyAyMC44LTguOCA4LjItMTMgMTkuNi0xNi4xIDI3LjMtNC43IDExLjYtOS41IDIzLjktMTQuMiAzNS42LTUuNyAxNC40LTE1LjMgNDguNC00MC4zIDUwLjYtNiAuNS0zNy4xLjItMzcuMS4yLTggMC0xNS44LTguOC0xNS4yLTE1LjguNy03LjkgMTUuOC00Ny42IDI0LjQtNzAuMSA4LTIwLjkgMTguOS00Mi4zIDI0LjctNjMuMyAzLjUtMTIuNyAxNS45LTI4LjggMzIuMS0zMi44IDEwLjUtMi42IDI2LjItMy4yIDQzLjcgMCAxNC41IDIuNiAxOSA0LjcgMjkuNyA0LjcgOS44IDAgMjIuMi01IDI4LjYtNS4yIDkuMS0uMyAxOS43IDQuMyAyMS4xIDE1LjIgMS43IDEzLjYtOC4zIDI4LjItMjUuMiAzMi42WiIgZmlsbD0iI2Q3ZDdkNyIvPgogIDxwYXRoIGZpbGw9IiNhZjIwMDkiIGQ9Ik0yMjUuMiA3NTV6Ii8+Cjwvc3ZnPgo=);
+                    background-size: 143px 61px;
+                    background-repeat: no-repeat;
+                    background-position: center 20px;
+                }
+/*]]>*/
+</style>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/vendor/jquery.min.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/assets/b7c5571cf8957553f95f6d9069eaed67/jquery.ba-bbq.min.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/main.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/chosen.ajaxaddition.jquery.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/functions.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/main_desktop.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/chosen.jquery.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/consent/bundle.js"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+console.info("%c [TM-ADs] Initialize Ads on domain .world (verein/kader)", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Render slot rectangle1 (/58778164/d_side_1) for google", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Render slot rectangle2 (/58778164/d_side_2) for google", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Render slot skyscraper (/58778164/d_right_1) for google", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Render slot billboard (/58778164/d_top_1) for google", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Render slot fullsize_contentad (/58778164/d_bottom_1) for google", "background: #282828; color: #bada55")
+    var oddsServe = function(placement,competition,match,node) {
+        if (!node){
+            var s=document.readyState==='loading'?document.getElementsByTagName('script'):[];
+            node=s.length?s[s.length-1].parentNode:null;
+        }
+        oddsServe.queue.push({contentUnitId:placement,competition:competition,match:match,node:node});
+    }
+    
+    oddsServe.onInit=function(callbacks){
+        if (typeof window.__tcfapi === 'function') {
+            __tcfapi('addEventListener', 2, function(tcdata, success) {
+                let tcf20compatibleString;
+                if(success) {
+                    if (tcdata.eventStatus === 'useractioncomplete') {
+                        tcf20compatibleString = tcdata.tcString;
+                    } else if (tcdata.eventStatus === 'tcloaded') {
+                        tcf20compatibleString = tcdata.tcString;
+                    }
+                    callbacks.setGdprOptions({
+                        gdpr:1,
+                        gdpr_pd:1,
+                        gdpr_consent:tcf20compatibleString,
+                    });
+                }
+            });
+        } else {
+            console.warn('E2: __tcfapi not found');
+        }
+    };
+    oddsServe.options={gdpr_wait:true};
+    oddsServe.queue=[];
+console.info("%c [TM-ADs] Add adslot configuration for 5 ad slots rectangle1 | rectangle2 | skyscraper | billboard | fullsize_contentad", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Adslots without configuration: fireplace | skyscraper-left-bound | skyscraperbtf | richmedia | 1by1px", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Register slots with JS vendor lib", "background: #282828; color: #bada55")
+window.addEventListener('load', () => {
+  const offset = window.matchMedia('(max-width: 768px)').matches ? 80 : 120;
+  document.querySelectorAll('[data-sticky]').forEach(node => {
+    const parent = node.parentElement;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) {
+        parent.style.position = 'sticky';
+        parent.style.top = `${offset}px`;
+        parent.style.zIndex = 12000000;
+        setTimeout(() => {
+          parent.style.removeProperty('position');
+          parent.style.removeProperty('top');
+          parent.style.removeProperty('z-index');
+        }, parseInt(node.dataset?.sticky) || 3000);
+        observer.unobserve(parent);
+      }
+    }, { rootMargin: `-${offset}px 0px 0px 0px`, threshold: 1 });
+    observer.observe(parent);
+  });
+});
+
+console.info("%c [TM-ADs] Render ad slots js for googleinhouse", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Added external ad script https://securepubads.g.doubleclick.net/tag/js/gpt.js for googleadvertising on wettbewerbe_team_rest", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Added external ad script https://tmsi.akamaized.net/javascript/prebid-11.46.0-261202.js for googleadvertising on wettbewerbe_team_rest", "background: #282828; color: #bada55")
+console.info("%c [TM-ADs] Added external ad script https://tmsi.akamaized.net/js/ad-setup/prebid/scripts/world.js for googleadvertising on wettbewerbe_team_rest", "background: #282828; color: #bada55")
+/*]]>*/
+</script>
+<title>ЦСКА Москва - Расширенный состав 26/27 | Transfermarkt</title>
+    <link rel="apple-touch-icon-precomposed" href="/apple-touch-icon-152x152.png">
+    
+<script type="text/javascript">
+   tmData = {
+       loggedIn : "0",
+       tmTraffic: "0",
+   };
+</script>
+<script src="/js/custom/tm-tracking-log.min.js"></script>
+<script>
+    const urlParams = new URLSearchParams(window.location.search);
+    let utmVars = {
+        eVar1: urlParams.get('utm_campaign'),
+        eVar6: urlParams.get('utm_source'),
+        eVar24: urlParams.get('utm_medium')
+    };
+    Object.keys(utmVars).forEach((k) => utmVars[k] == null && delete utmVars[k]);
+
+    window.tmAnalyticsDataLayer = window.tmAnalyticsDataLayer || [];
+    window.tmAnalytics = {
+        dimensions: {
+            eVar7: 'CSKA Moscow (2410)',
+			eVar8: 'Premier Liga (RU1)',
+			eVar9: 'Russia',
+			eVar10: 'https://www.transfermarkt.world/zska-moskau/kader/verein/2410',
+			...utmVars,
+            evar19: window.location.href,
+            eVar35 : '',
+			eVar37 : '',
+                },
+    properties: {
+        prop2: 'statistik',
+		prop3: 'verein',
+		prop4: 'kader',
+		prop5: '2410',
+		prop14: 'statistik_verein_kader_2410',
+		prop9: window.location.hostname,
+        prop10: window.location.href,
+        prop1 : 'false',
+    },
+    pageDetails: {
+        pageViews: {
+            value: 1
+        },
+        isErrorPage: 'false',
+            isHomepage: 'false',
+            name: 'ЦСКА Москва - Расширенный состав 26/27 | Transfermarkt',
+            URL: window.location.href,
+            server: 'prod-tm-server-web-12232'
+    },
+    };
+
+function tmEventForLink(category, aTag, label) {
+    const url = new URL(aTag.href);
+    const link = url.pathname + url.search;
+    tmEvent(category, link, label);
+}
+
+function tmEvent(category, action, label, detail = '') {
+    if (typeof gtag === 'function') {
+        gtag('event',
+            action,
+            {
+                'event_category': category,
+                'event_label': label
+            }
+        );
+    }
+
+    const ev = {
+        event: 'tmEvent',
+        tmEvent: {
+            customDimensions: {
+                eVars: {
+                    ...tmAnalytics.dimensions
+                },
+                props: {
+                    prop6: category,
+                    prop7: action,
+                    prop8: label,
+                    prop17: detail,
+                    ...tmAnalytics.properties
+                }
+            },
+            event1to100: {
+                event7: {
+                    value: 1
+                },
+                event8: null,
+            },
+            session: {
+                web: {
+                    webInteraction: {
+                        linkClicks: {
+                            value: 1
+                        }
+                    },
+                    webPageDetails: {
+                        ...tmAnalytics.pageDetails,
+                        ...{
+                            pageViews: {
+                                value: null
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    };
+
+    const pushEvent = () => {
+        if (typeof tmTrackingDebugLog === 'function') {
+            tmTrackingDebugLog(ev);
+        }
+        tmAnalyticsDataLayer.push(ev);
+        tmAnalyticsDataLayer.push(function (dl) {
+            const state = dl.getState();
+        });
+    };
+
+     if (!window._satellite) {
+        once = false;
+        window._satellite = { _monitors: [{
+            ruleTriggered: (e) => {
+                if (once) {
+                    return;
+                }
+                once = true;
+                setTimeout(pushEvent, 1);
+            }
+        }] };
+    } else {
+        pushEvent();
+    }
+}
+function tmTrackingAndAds() {
+    if (typeof gtag === 'function') {
+        gtag("event", "page_view", {
+            page_path: "/jsContent" + window.location.pathname
+        });
+    }
+
+    const ev = {
+        event: 'tmTrackingAndAds',
+        tmTrackingAndAds: {
+            customDimensions: {
+                eVars: tmAnalytics.dimensions,
+                props: tmAnalytics.properties
+            },
+            event1to100: {
+                event7: null,
+                event8: {
+                    value: 1
+                }
+            },
+            session: {
+                web: {
+                    webInteraction: {
+                        linkClicks: {
+                            value: null
+                        }
+                    },
+                    webPageDetails: {
+                        ...tmAnalytics.pageDetails,
+                        ...{
+                            pageViews: {
+                                value: 1
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    };
+
+    if (typeof tmTrackingDebugLog === 'function') {
+        tmTrackingDebugLog(ev);
+    }
+
+    tmAnalyticsDataLayer.push(ev);
+    tmAnalyticsDataLayer.push(function (dl) {
+        const state = dl.getState();
+    });
+}
+function tmTiming(value, name, event_category, event_label) {
+    console.log('tmTiming', value, name, event_category, event_label);
+}
+
+        !function(e,a,n,t){var i=e.head;if(i){
+            if (a) return;
+            var o=e.createElement("style");
+            o.id="alloy-prehiding",o.innerText=n,i.appendChild(o),setTimeout(function(){o.parentNode&&o.parentNode.removeChild(o)},t)}}
+        (document, document.location.href.indexOf("adobe_authoring_enabled") !== -1, ".personalization-container { opacity: 0 !important }", 3000);
+
+            !function(n,o){o.forEach(function(o){n[o]||((n.__alloyNS=n.__alloyNS||
+                []).push(o),n[o]=function(){var u=arguments;return new Promise(
+                function(i,l){n[o].q.push([i,l,u])})},n[o].q=[])})}
+            (window,["alloy"]);
+</script>
+<tm-consent
+    type="adobeanalytics"
+    no-checkbox
+    embed="PHNjcmlwdCBhc3luYyBzcmM9Imh0dHBzOi8vYXNzZXRzLmFkb2JlZHRtLmNvbS83Y2FkY2E5NWRkOWEvY2Q0YWI4ODRkMjMxL2xhdW5jaC0wMTI3MmI0MDBjNjUubWluLmpzIj48L3NjcmlwdD4=">
+</tm-consent>
+
+    <script type="text/javascript" src="https://tmssl.akamaized.net//ads/ads.js"></script>
+    <script type="text/javascript">
+        window.tmGaId = "UA-3816204-13";
+        // TM-23558 / TM-23709: Allowlist der Transfermarkt-Domains für die Cross-Domain-ECID-Übergabe.
+        // Abgeleitet aus den 27 aktiven Transfermarkt-Web-Domains (domains.yml),
+        // Basis-Domains ohne www. — Subdomains werden per Suffix-Prüfung abgedeckt.
+        window.transfermarktCrossDomainAllowed = ["transfermarkt.com.ar","transfermarkt.at","transfermarkt.be","transfermarkt.com.br","transfermarkt.ch","transfermarkt.co","transfermarkt.com","transfermarkt.de","transfermarkt.es","transfermarkt.fr","transfermarkt.gr","transfermarkt.co.id","transfermarkt.co.in","transfermarkt.it","transfermarkt.jp","transfermarkt.co.kr","transfermarkt.mx","transfermarkt.nl","transfermarkt.pe","transfermarkt.pl","transfermarkt.pt","transfermarkt.ro","transfermarkt.com.tr","transfermarkt.co.uk","transfermarkt.us","transfermarkt.world","transfermarkt.co.za"];
+
+        function sendIvwData() {}
+    </script>
+            <link rel="canonical" href="https://www.transfermarkt.world/zska-moskau/kader/verein/2410">
+    </head>
+
+<body class="desktop " itemscope itemtype="http://schema.org/WebPage" data-tm-tld="world" data-cmp-layer-id="910282" data-db-name="world-der-zauberzwerg"  >
+    
+        <div id="main">
+                    <button id="back-to-top" title="Nach oben">
+                <svg xmlns="http://www.w3.org/2000/svg" width="17.795" height="10.009" viewBox="0 0 17.795 10.009">
+                    <path id="angle-up" d="M20.683,17.01a1.112,1.112,0,0,1-.786-.326l-7-7-7,7a1.112,1.112,0,1,1-1.573-1.573l7.785-7.785a1.112,1.112,0,0,1,1.573,0l7.785,7.785a1.112,1.112,0,0,1-.786,1.9Z" transform="translate(-4 -7)" fill="#fff"/>
+                </svg>
+            </button>
+            <div class="werbung-skyscraper-left-bound-container">
+                            </div>
+            <div class="werbung-skyscraper-container">
+                <div class="ad-placement-note werbung werbung-skyscraper"  data-ad-placement-note="Реклама">
+  <div id="d_right_1" style="min-height: 600px;">
+  </div>
+</div>
+            </div>
+
+            <div class="werbung-skyscraperbtf-container">
+                            </div>
+        
+        <div id="tm-overlay"></div>
+
+                    <div class="tm-header__box">
+                <!-- logo  -->
+                <a href="/" class="tm-header__logo" onclick="tmEvent('hauptnavi', '/', 'TM-Logo');">
+                    <img src="https://tmsi.akamaized.net/head/tm_logo_rebrush.svg"
+                         height="62"
+                         width="156"
+                         title="Transfermarkt"
+                         alt="Transfermarkt"
+                    >
+                </a>
+
+                <!-- domainswitcher  -->
+                <div class="domin-swicher">
+                    <tm-domain-switcher
+                        tld="world"
+                        translations='{&quot;chooseYourDomain&quot;:&quot;\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0441\u0432\u043e\u0439 \u0434\u043e\u043c\u0435\u043d&quot;}'></tm-domain-switcher>
+                </div>
+
+                <!-- live -->
+                <tm-live-match-count
+                    class="tm-header__live"
+                    auto-request                    content='{&quot;liveMatches&quot;:&quot;\u041c\u0430\u0442\u0447\u0438 \u043e\u043d\u043b\u0430\u0439\u043d&quot;,&quot;liveMatch&quot;:&quot;\u041c\u0430\u0442\u0447 \u0432 \u043e\u043d\u043b\u0430\u0439\u043d-\u0440\u0435\u0436\u0438\u043c\u0435&quot;,&quot;live&quot;:&quot;Live&quot;}'></tm-live-match-count>
+
+                <!-- Search -->
+                                    <div class="tm-header__search " id="schnellsuche-platz">
+                        <form name="schnellsuche" id="schnellsuche" class="tm-header__form" action="/schnellsuche/ergebnis/schnellsuche">
+                            <input type="text" name="query" class="tm-header__input--search-field" onClick="" placeholder="Введите текст для поиска…" autocorrect="off" spellcheck="false" value="" />
+                            <button type="submit" value="" class="tm-header__input--search-send" alt="Поиск">
+                                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0 0 18 18">
+                                    <path d="M17.825,16.847 L14.28,13.303 C17.072,9.987 16.756,5.061 13.563,2.13 C10.37,-0.8 5.435,-0.695 2.37,2.37 C-0.695,5.435 -0.8,10.37 2.13,13.563 C5.061,16.756 9.987,17.072 13.303,14.28 L16.847,17.825 C17.121,18.069 17.538,18.057 17.797,17.797 C18.057,17.538 18.069,17.121 17.825,16.847 z M1.418,8.108 C1.417,4.413 4.412,1.417 8.107,1.416 C11.802,1.415 14.798,4.411 14.799,8.106 C14.799,11.801 11.804,14.797 8.108,14.797 C4.414,14.797 1.419,11.803 1.418,8.108 z" fill="#000" />
+                                </svg>
+                            </button>
+                        </form>
+                        <a href="/detailsuche/spielerdetail/suche" title="Расширенный поиск игроков" id="detailsuche-head" class="tm-header__search-detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="18" height="18" viewBox="0, 0, 18, 18">
+                                <path d="M3.138,3.558 C3.137,1.593 4.727,0 6.69,0 C8.652,-0 10.243,1.592 10.243,3.556 C10.243,5.521 8.653,7.113 6.69,7.113 C4.729,7.113 3.138,5.522 3.138,3.558 z M8.233,13.187 C8.261,11.778 8.861,10.442 9.893,9.486 C9.967,9.418 9.997,9.315 9.971,9.219 C9.946,9.119 9.863,9.044 9.76,9.03 C9.331,8.938 8.893,8.893 8.454,8.895 L4.906,8.895 C3.583,8.808 2.286,9.298 1.35,10.239 C0.414,11.179 -0.07,12.479 0.021,13.804 C-0.085,14.656 0.209,15.509 0.817,16.114 C1.425,16.72 2.279,17.009 3.13,16.897 L9.266,16.897 C9.372,16.895 9.467,16.831 9.508,16.732 C9.549,16.634 9.527,16.521 9.453,16.444 C8.665,15.544 8.232,14.387 8.236,13.191 z M17.805,17.804 C17.68,17.93 17.511,18 17.334,18 C17.158,18 16.989,17.93 16.864,17.804 L15.237,16.177 C13.686,17.242 11.58,16.949 10.378,15.501 C9.176,14.052 9.274,11.926 10.604,10.594 C11.934,9.263 14.058,9.165 15.505,10.368 C16.952,11.571 17.244,13.68 16.181,15.233 L17.805,16.866 C18.065,17.126 18.065,17.548 17.805,17.808 z M15.484,13.182 C15.484,11.911 14.455,10.881 13.186,10.881 C11.917,10.881 10.888,11.911 10.888,13.182 C10.888,14.452 11.917,15.482 13.186,15.482 C14.455,15.482 15.484,14.452 15.484,13.182 z" fill="#000" />
+                            </svg>
+                        </a>
+                                            </div>
+                
+                <!-- login button -->
+                <div class="tm-header__login">
+                    <tm-userbox translations='{&quot;addFavorite&quot;:&quot;\u0414\u043e\u0431\u0430\u0432\u0438\u0442\u044c \u0432 \u0438\u0437\u0431\u0440\u0430\u043d\u043d\u043e\u0435&quot;,&quot;adminArea&quot;:&quot;\u0417\u043e\u043d\u0430 \u0430\u0434\u043c\u0438\u043d\u0438\u0441\u0442\u0440\u0430\u0442\u043e\u0440\u0430&quot;,&quot;adminTools&quot;:&quot;\u0418\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u044b \u0430\u0434\u043c\u0438\u043d\u0438\u0441\u0442\u0440\u0430\u0442\u043e\u0440\u0430&quot;,&quot;allFavoriteLinkText&quot;:&quot;\u041f\u0435\u0440\u0435\u0439\u0442\u0438 \u043a \u043c\u043e\u0438\u043c \u043b\u044e\u0431\u0438\u043c\u044b\u043c \u0441\u0441\u044b\u043b\u043a\u0430\u043c&quot;,&quot;applyAsModOrDatascout&quot;:&quot;\u041f\u043e\u0434\u0430\u0439\u0442\u0435 \u0437\u0430\u044f\u0432\u043a\u0443 \u043d\u0430 \u0443\u0447\u0430\u0441\u0442\u0438\u0435 \u0432 \u043a\u0430\u0447\u0435\u0441\u0442\u0432\u0435 \u043c\u043e\u0434\u0435\u0440\u0430\u0442\u043e\u0440\u0430 \u0438\u043b\u0438 \u0441\u043a\u0430\u0443\u0442\u0430 \u0434\u0430\u043d\u043d\u044b\u0445&quot;,&quot;checkAllNews&quot;:&quot;\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c \u0432\u0441\u0435 \u043d\u043e\u0432\u043e\u0441\u0442\u0438&quot;,&quot;checkAllRumours&quot;:&quot;\u041f\u043e\u0441\u043c\u043e\u0442\u0440\u0438\u0442\u0435 \u0432\u0441\u0435 \u0441\u043b\u0443\u0445\u0438&quot;,&quot;chooseYourDomain&quot;:&quot;\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0441\u0432\u043e\u0439 \u0434\u043e\u043c\u0435\u043d&quot;,&quot;clickAgain&quot;:&quot;\u041d\u0430\u0436\u043c\u0438\u0442\u0435 \u0435\u0449\u0451 \u0440\u0430\u0437, \u0447\u0442\u043e\u0431\u044b \u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u043a\u043e\u0440\u043e\u0442\u043a\u0443\u044e \u0441\u0441\u044b\u043b\u043a\u0443 \u0432 \u0431\u0443\u0444\u0435\u0440 \u043e\u0431\u043c\u0435\u043d\u0430&quot;,&quot;clubBoard&quot;:&quot;\u041a\u043b\u0443\u0431\u043d\u044b\u0439 \u0444\u043e\u0440\u0443\u043c&quot;,&quot;confirm&quot;:&quot;\u041e\u041a&quot;,&quot;copied&quot;:&quot;\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440 \u043e\u0431\u043c\u0435\u043d\u0430&quot;,&quot;copyLink&quot;:&quot;\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0441\u0441\u044b\u043b\u043a\u0443&quot;,&quot;createAccount&quot;:&quot;\u0421\u043e\u0437\u0434\u0430\u0439\u0442\u0435 \u0441\u0432\u043e\u0439 \u0430\u043a\u043a\u0430\u0443\u043d\u0442&quot;,&quot;createNewMessage&quot;:&quot;\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043d\u043e\u0432\u043e\u0435 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0435&quot;,&quot;createShortlink&quot;:&quot;\u0421\u043e\u0437\u0434\u0430\u0442\u044c \u043a\u043e\u0440\u043e\u0442\u043a\u0443\u044e \u0441\u0441\u044b\u043b\u043a\u0443&quot;,&quot;createShortNews&quot;:&quot;\u041d\u0430\u043f\u0438\u0441\u0430\u0442\u044c \u043a\u043e\u0440\u043e\u0442\u043a\u0443\u044e \u043d\u043e\u0432\u043e\u0441\u0442\u044c&quot;,&quot;dashboard&quot;:&quot;\u041e\u0431\u0437\u043e\u0440&quot;,&quot;dataAdministration&quot;:&quot;\u0422\u0435\u0445\u043f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430 \u0434\u0430\u043d\u043d\u044b\u0445&quot;,&quot;debug&quot;:&quot;\u041e\u0442\u043b\u0430\u0434\u043a\u0430&quot;,&quot;deleteAll&quot;:&quot;\u0423\u0434\u0430\u043b\u0438\u0442\u044c \u0432\u0441\u0435&quot;,&quot;deleteConfirm&quot;:&quot;\u0414\u0430, \u0443\u0434\u0430\u043b\u0438\u0442\u044c \u0432\u0441\u0435.&quot;,&quot;editText&quot;:&quot;\u0420\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c&quot;,&quot;forgotPassword&quot;:&quot;\u0417\u0430\u0431\u044b\u043b\u0438 \u043f\u0430\u0440\u043e\u043b\u044c?&quot;,&quot;forgotUsername&quot;:&quot;\u0417\u0430\u0431\u044b\u043b\u0438 \u0441\u0432\u043e\u0435 \u0438\u043c\u044f \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044f?&quot;,&quot;forgotLoginDetails&quot;:&quot;\u0417\u0430\u0431\u044b\u043b\u0438 \u0434\u0430\u043d\u043d\u044b\u0435 \u0434\u043b\u044f \u0432\u0445\u043e\u0434\u0430?&quot;,&quot;forum&quot;:&quot;forum&quot;,&quot;groundhoppingTool&quot;:&quot;\u0418\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442 \u0434\u043b\u044f \u0413\u0440\u0430\u0443\u043d\u0434\u0445\u043e\u043f\u043f\u0438\u043d\u0433\u0430&quot;,&quot;lastMatch&quot;:&quot;\u041f\u043e\u0441\u043b\u0435\u0434\u043d\u0438\u0439 \u043c\u0430\u0442\u0447&quot;,&quot;signin&quot;:&quot;\u041b\u043e\u0433\u0438\u043d&quot;,&quot;login&quot;:&quot;\u041b\u043e\u0433\u0438\u043d&quot;,&quot;logOut&quot;:&quot;\u0412\u044b\u0439\u0442\u0438&quot;,&quot;manageFavorites&quot;:&quot;\u0420\u0435\u0434\u0430\u043a\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0444\u0430\u0432\u043e\u0440\u0438\u0442\u043e\u0432&quot;,&quot;marketValue&quot;:&quot;\u0440\u044b\u043d\u043e\u0447\u043d\u0430\u044f \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u044c&quot;,&quot;matchplan&quot;:&quot;\u041a\u0430\u043b\u0435\u043d\u0434\u0430\u0440\u044c&quot;,&quot;messages&quot;:&quot;\u0421\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f&quot;,&quot;myClub&quot;:&quot;\u041c\u043e\u0439 \u043a\u043b\u0443\u0431&quot;,&quot;myClubText&quot;:&quot;\u043c\u043e\u0439_\u043a\u043b\u0443\u0431_\u0442\u0435\u043a\u0441\u0442&quot;,&quot;myDreamTeam&quot;:&quot;\u041a\u043e\u043c\u0430\u043d\u0434\u0430 \u043c\u043e\u0435\u0439 \u043c\u0435\u0447\u0442\u044b&quot;,&quot;myFavorites&quot;:&quot;\u041c\u043e\u0438 \u0444\u0430\u0432\u043e\u0440\u0438\u0442\u044b&quot;,&quot;myFavoritesText&quot;:&quot;\u043c\u043e\u0439_\u0444\u0430\u0432\u043e\u0440\u0438\u0442_\u0442\u0435\u043a\u0441\u0442&quot;,&quot;myProfile&quot;:&quot;\u041c\u043e\u0439 \u043f\u0440\u043e\u0444\u0438\u043b\u044c&quot;,&quot;news&quot;:&quot;\u041d\u043e\u0432\u043e\u0441\u0442\u0438&quot;,&quot;newsAdministration&quot;:&quot;\u0423\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435 \u043d\u043e\u0432\u043e\u0441\u0442\u044f\u043c\u0438&quot;,&quot;nextMatch&quot;:&quot;\u0421\u043b\u0435\u0434\u0443\u044e\u0449\u0438\u0439 \u043c\u0430\u0442\u0447&quot;,&quot;noNewNotifications&quot;:&quot;\u041d\u0435\u0442 \u043d\u043e\u0432\u044b\u0445 \u0443\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u0439&quot;,&quot;notifications&quot;:&quot;\u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f&quot;,&quot;notificationsDeletedAutomatically&quot;:&quot;\u041f\u0440\u0438\u043c\u0435\u0447\u0430\u043d\u0438\u0435: \u0423\u0432\u0435\u0434\u043e\u043c\u043b\u0435\u043d\u0438\u044f \u0430\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u0435\u0441\u043a\u0438 \u0443\u0434\u0430\u043b\u044f\u044e\u0442\u0441\u044f \u0447\u0435\u0440\u0435\u0437 30 \u0434\u043d\u0435\u0439.&quot;,&quot;notifyDeleteMessage&quot;:&quot;\u043b\u0438\u0447\u043d\u044b\u0435 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f \u0441\u0442\u0430\u0440\u0448\u0435 1 \u0433\u043e\u0434\u0430 \u0431\u0443\u0434\u0443\u0442 \u0432\u0440\u0435\u043c\u044f \u043e\u0442 \u0432\u0440\u0435\u043c\u0435\u043d\u0438 \u0443\u0434\u0430\u043b\u044f\u0442\u044c\u0441\u044f (\u0437\u0430 \u0438\u0441\u043a\u043b\u044e\u0447\u0435\u043d\u0438\u0435\u043c \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u0439 \u0441\u043a\u0430\u0443\u0442\u043e\u0432 \u0434\u0430\u043d\u043d\u044b\u0445 \u0438 \u043c\u043e\u0434\u0435\u0440\u0430\u0442\u043e\u0440\u043e\u0432).&quot;,&quot;or&quot;:&quot;\u0438\u043b\u0438&quot;,&quot;other&quot;:&quot;\u0420\u0430\u0437\u043d\u043e\u0435&quot;,&quot;overview&quot;:&quot;\u043e\u0431\u0437\u043e\u0440&quot;,&quot;password&quot;:&quot;\u041f\u0430\u0440\u043e\u043b\u044c&quot;,&quot;playerRatings&quot;:&quot;\u041e\u0446\u0435\u043d\u043a\u0430 \u0438\u0433\u0440\u043e\u043a\u043e\u0432&quot;,&quot;playerWatchlist&quot;:&quot;\u0421\u043f\u0438\u0441\u043e\u043a \u043d\u0430\u0431\u043b\u044e\u0434\u0435\u043d\u0438\u044f \u0438\u0433\u0440\u043e\u043a\u043e\u0432&quot;,&quot;postponed&quot;:&quot;\u043f\u0435\u0440\u0435\u043d\u0435\u0441\u0435\u043d&quot;,&quot;profile&quot;:&quot;\u041f\u0440\u043e\u0444\u0438\u043b\u044c&quot;,&quot;progDebug&quot;:&quot;\u041f\u0440\u043e\u0433. \u041e\u0442\u043b\u0430\u0434\u043a\u0430&quot;,&quot;progProfile&quot;:&quot;\u041f\u0440\u043e\u0433. \u041f\u0440\u043e\u0444\u0438\u043b\u044c&quot;,&quot;registerNow&quot;:&quot;\u0417\u0430\u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u0443\u0439\u0442\u0435\u0441\u044c \u0441\u0435\u0439\u0447\u0430\u0441&quot;,&quot;rememberMe&quot;:&quot;\u0421\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c \u043b\u043e\u0433\u0438\u043d&quot;,&quot;removeFavorite&quot;:&quot;\u0423\u0431\u0440\u0430\u0442\u044c \u0438\u0437 \u0438\u0437\u0431\u0440\u0430\u043d\u043d\u043e\u0433\u043e&quot;,&quot;rumors&quot;:&quot;\u0421\u043b\u0443\u0445\u0438&quot;,&quot;schedule&quot;:&quot;\u0440\u0430\u0441\u043f\u0438\u0441\u0430\u043d\u0438\u0435&quot;,&quot;sessionExpired&quot;:&quot;\u0412\u0430\u0448 \u0441\u0435\u0430\u043d\u0441 \u043d\u0430 Transfermarkt \u0438\u0441\u0442\u0435\u043a. \u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u0432\u043e\u0439\u0434\u0438\u0442\u0435 \u0432 \u0441\u0438\u0441\u0442\u0435\u043c\u0443 \u0437\u0430\u043d\u043e\u0432\u043e.&quot;,&quot;sessionExpiredTitle&quot;:&quot;\u0421\u0435\u0441\u0441\u0438\u044f \u0437\u0430\u043a\u043e\u043d\u0447\u0438\u043b\u0430\u0441\u044c&quot;,&quot;setting&quot;:&quot;\u041d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438&quot;,&quot;shortlink&quot;:&quot;\u041a\u043e\u0440\u043e\u0442\u043a\u0430\u044f \u0441\u0441\u044b\u043b\u043a\u0430&quot;,&quot;shortLinkCreationError&quot;:&quot;\u041f\u0440\u043e\u0438\u0437\u043e\u0448\u043b\u0430 \u043e\u0448\u0438\u0431\u043a\u0430 \u043f\u0440\u0438 \u0441\u043e\u0437\u0434\u0430\u043d\u0438\u0438 \u043a\u043e\u0440\u043e\u0442\u043a\u043e\u0439 \u0441\u0441\u044b\u043b\u043a\u0438.&quot;,&quot;shortLinkHasBeenCreated&quot;:&quot;\u041a\u043e\u0440\u043e\u0442\u043a\u0430\u044f \u0441\u0441\u044b\u043b\u043a\u0430 \u0431\u044b\u043b\u0430 \u0441\u043e\u0437\u0434\u0430\u043d\u0430 \u0438 \u0441\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u0430 \u0432 \u0431\u0443\u0444\u0435\u0440 \u043e\u0431\u043c\u0435\u043d\u0430.&quot;,&quot;shortLinkIsBeingCreated&quot;:&quot;\u0421\u043e\u0437\u0434\u0430\u043d\u0438\u0435 \u043a\u043e\u0440\u043e\u0442\u043a\u043e\u0439 \u0441\u0441\u044b\u043b\u043a\u0438...&quot;,&quot;showAllMessages&quot;:&quot;\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u044c \u0432\u0441\u0435 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f&quot;,&quot;totalMarketValue&quot;:&quot;\u041e\u0431\u0449\u0430\u044f \u0441\u0442\u043e\u0438\u043c\u043e\u0441\u0442\u044c&quot;,&quot;translation&quot;:&quot;\u041f\u0435\u0440\u0435\u0432\u043e\u0434&quot;,&quot;username&quot;:&quot;\u0418\u043c\u044f \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044f&quot;,&quot;whyRegister&quot;:&quot;\u0417\u0430\u0447\u0435\u043c \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0438\u0440\u043e\u0432\u0430\u0442\u044c\u0441\u044f?&quot;,&quot;Bitte korrigieren Sie die markierten Felder&quot;:&quot;\u041f\u043e\u0436\u0430\u043b\u0443\u0439\u0441\u0442\u0430, \u0438\u0441\u043f\u0440\u0430\u0432\u044c\u0442\u0435 \u0432\u044b\u0434\u0435\u043b\u0435\u043d\u043d\u044b\u0435 \u043f\u043e\u043b\u044f&quot;,&quot;mindestensDreiZeichen&quot;:&quot;\u041d\u0435 \u043c\u0435\u043d\u0435\u0435 \u0442\u0440\u0451\u0445 \u0441\u0438\u043c\u0432\u043e\u043b\u043e\u0432&quot;,&quot;mindestensAchtZeichen&quot;:&quot;\u041d\u0435 \u043c\u0435\u043d\u0435\u0435 \u0432\u043e\u0441\u044c\u043c\u0438 \u0441\u0438\u043c\u0432\u043e\u043b\u043e\u0432&quot;,&quot;pleaseCorrectFields&quot;:&quot;profil&quot;,&quot;minThreeCharacters&quot;:&quot;\u041c\u0438\u043d\u0438\u043c\u0443\u043c \u0442\u0440\u0438 \u0441\u0438\u043c\u0432\u043e\u043b\u0430&quot;,&quot;minEightCharacters&quot;:&quot;\u041c\u0438\u043d\u0438\u043c\u0443\u043c \u0432\u043e\u0441\u0435\u043c\u044c \u0441\u0438\u043c\u0432\u043e\u043b\u043e\u0432&quot;,&quot;noAtCharacter&quot;:&quot;\u0421\u0438\u043c\u0432\u043e\u043b @ \u043d\u0435 \u0434\u043e\u043f\u0443\u0441\u043a\u0430\u0435\u0442\u0441\u044f \u0432 \u0438\u043c\u0435\u043d\u0438 \u043f\u043e\u043b\u044c\u0437\u043e\u0432\u0430\u0442\u0435\u043b\u044f.&quot;,&quot;agentProfile&quot;:&quot;\u041c\u043e\u0439 \u043f\u0440\u043e\u0444\u0438\u043b\u044c \u0430\u0433\u0435\u043d\u0442\u0441\u0442\u0432\u0430&quot;}' page-title="ЦСКА Москва - Расширенный состав 26/27 | Transfermarkt" tld="world" agent-profile=""  />
+                </div>
+            </div>
+        
+        
+                        <!-- mobile end -->
+            <nav class="main-navbar">
+                                    <a href="/" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/', 'Откройте для себя')">
+                        Откройте для себя                    </a>
+                                    <a href="/navigation/transfersundgeruechte" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/navigation/transfersundgeruechte', 'Трансферы и слухи')">
+                        Трансферы и слухи                    </a>
+                                    <a href="/navigation/marktwerte" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/navigation/marktwerte', 'Рыночные стоимости')">
+                        Рыночные стоимости                    </a>
+                                    <a href="/navigation/wettbewerbe" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/navigation/wettbewerbe', 'Соревнования')">
+                        Соревнования                    </a>
+                                    <a href="/navigation/statistiken" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/navigation/statistiken', 'Статистика')">
+                        Статистика                    </a>
+                                    <a href="/navigation/community" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/navigation/community', 'Форумы')">
+                        Форумы                    </a>
+                                    <a href="/navigation/gaming" class="main-navbar__lp-link " onclick="tmEvent('hauptnavi', '/navigation/gaming', 'Игры')">
+                        Игры                    </a>
+                                <div class="main-navbar__details">
+                    <div class="hamburger">
+                        <em></em>
+                    </div>
+                    <div class="dropdown-layer"></div>
+                    <div class="main-navbar__dropdown">
+                                                            <div class="recommendation">
+        
+    
+                            <div class="tm-discover__hero-container tm-discover__hero-container-grid tm-discover-container-grid">
+                    
+                                    <section class="tm-button-list__wrapper tm-button-list__wrapper--two-thirds  "><span class="tm-discover__h2">Рекомендации</span><ul class="tm-button-list"><li><a
+                        href="/premer-liga/startseite/wettbewerb/UKR1"
+                        title="Премьер-лига"
+                        target=""
+                        class="tm-button-list__list-item tm-button-list__list-item--big "
+                        onclick="tmEvent('recommendations_recommendation', '/premer-liga/startseite/wettbewerb/UKR1' , '1_1', 'buttonList');"
+                    ><img
+                            src="https://img.a.transfermarkt.technology/logo/homepageWappen150x150/ukr1.png?lm=1789377137"
+                            alt="Премьер-лига"
+                            class="tm-button-list__image tm-button-list__image--big 1"
+                            width="54"
+                            height="36"
+                        ></a></li><li><a
+                        href="/liga-1/startseite/wettbewerb/FR1"
+                        title="Лига 1"
+                        target=""
+                        class="tm-button-list__list-item tm-button-list__list-item--big "
+                        onclick="tmEvent('recommendations_recommendation', '/liga-1/startseite/wettbewerb/FR1' , '1_2', 'buttonList');"
+                    ><img
+                            src="https://img.a.transfermarkt.technology/logo/homepageWappen150x150/fr1.png?lm=1789377131"
+                            alt="Лига 1"
+                            class="tm-button-list__image tm-button-list__image--big 1"
+                            width="54"
+                            height="36"
+                        ></a></li><li><a
+                        href="/premer-liga/startseite/wettbewerb/GB1"
+                        title="Премьер-Лига"
+                        target=""
+                        class="tm-button-list__list-item tm-button-list__list-item--big "
+                        onclick="tmEvent('recommendations_recommendation', '/premer-liga/startseite/wettbewerb/GB1' , '1_3', 'buttonList');"
+                    ><img
+                            src="https://img.a.transfermarkt.technology/logo/homepageWappen150x150/gb1.png?lm=1789377131"
+                            alt="Премьер-Лига"
+                            class="tm-button-list__image tm-button-list__image--big 1"
+                            width="54"
+                            height="36"
+                        ></a></li><li><a
+                        href="/seria-a/startseite/wettbewerb/IT1"
+                        title="Серия А"
+                        target=""
+                        class="tm-button-list__list-item tm-button-list__list-item--big "
+                        onclick="tmEvent('recommendations_recommendation', '/seria-a/startseite/wettbewerb/IT1' , '1_4', 'buttonList');"
+                    ><img
+                            src="https://img.a.transfermarkt.technology/logo/homepageWappen150x150/it1.png?lm=1789377132"
+                            alt="Серия А"
+                            class="tm-button-list__image tm-button-list__image--big 1"
+                            width="54"
+                            height="36"
+                        ></a></li><li><a
+                        href="/bundesliga/startseite/wettbewerb/L1"
+                        title="Бундеслига"
+                        target=""
+                        class="tm-button-list__list-item tm-button-list__list-item--big "
+                        onclick="tmEvent('recommendations_recommendation', '/bundesliga/startseite/wettbewerb/L1' , '1_5', 'buttonList');"
+                    ><img
+                            src="https://img.a.transfermarkt.technology/logo/homepageWappen150x150/l1.png?lm=1789377132"
+                            alt="Бундеслига"
+                            class="tm-button-list__image tm-button-list__image--big 1"
+                            width="54"
+                            height="36"
+                        ></a></li><li><a
+                        href="/laliga/startseite/wettbewerb/ES1"
+                        title="ЛаЛига"
+                        target=""
+                        class="tm-button-list__list-item tm-button-list__list-item--big "
+                        onclick="tmEvent('recommendations_recommendation', '/laliga/startseite/wettbewerb/ES1' , '1_6', 'buttonList');"
+                    ><img
+                            src="https://img.a.transfermarkt.technology/logo/homepageWappen150x150/es1.png?lm=1789377130"
+                            alt="ЛаЛига"
+                            class="tm-button-list__image tm-button-list__image--big 1"
+                            width="54"
+                            height="36"
+                        ></a></li></ul></section>
+                                                                                
+        
+    
+                
+                                    <section class="tm-button-list__wrapper tm-button-list__wrapper--one-third  tm-button-list__desktop"><span class="tm-discover__h2">Агенты игроков</span><ul class="tm-button-list"><li><a
+                        href="/agent-support/beraterIndex/berater"
+                        title="Поддержка агентов"
+                        target="_self"
+                        class="tm-button-list__list-item tm-button-list__list-item--big tm-button-list__agent"
+                        onclick="tmEvent('recommendations_recommendation', '/agent-support/beraterIndex/berater' , '2_1', 'buttonList');"
+                    ><img
+                            src="https://tmsi.akamaized.net/rebrush/navigation/agent-support.webp"
+                            alt=""
+                            class="tm-button-list__image tm-button-list__image--big tm-button-list__image--country tm-button-list__image--border"
+                            width="54"
+                            height="36"
+                        >Поддержка<br>агентов</a></li><li><a
+                        href="/berater/beraterfirmenuebersicht/berater"
+                        title="Агентства игроков"
+                        target="_self"
+                        class="tm-button-list__list-item tm-button-list__list-item--big tm-button-list__agent"
+                        onclick="tmEvent('recommendations_recommendation', '/berater/beraterfirmenuebersicht/berater' , '2_2', 'buttonList');"
+                    ><img
+                            src="https://tmsi.akamaized.net/rebrush/navigation/agent-statistic.webp"
+                            alt=""
+                            class="tm-button-list__image tm-button-list__image--big tm-button-list__image--country tm-button-list__image--border"
+                            width="54"
+                            height="36"
+                        >Агентства<br>игроков</a></li><li><a
+                        href="/premium-service/berater"
+                        title="Премиум-сервис"
+                        target="_self"
+                        class="tm-button-list__list-item tm-button-list__list-item--big tm-button-list__agent"
+                        onclick="tmEvent('recommendations_recommendation', '/premium-service/berater' , '2_3', 'buttonList');"
+                    ><img
+                            src="https://tmsi.akamaized.net/rebrush/navigation/premium-service.webp"
+                            alt=""
+                            class="tm-button-list__image tm-button-list__image--big tm-button-list__image--country tm-button-list__image--border"
+                            width="54"
+                            height="36"
+                        >Премиум-<br>сервис</a></li></ul></section>
+                                                                                
+        
+    
+                
+                                            
+<section class="tm-link-list-container tm-link-list--full ">
+        <div
+        class="tm-link-list-element"
+        role="navigation"
+        aria-label=""
+    >
+                    
+                        
+                                            <ul
+    class="tm-link-list-unordered   recommendation__links"
+>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/statistik/neuestetransfers"
+                    title="Последние трансферы"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/statistik/neuestetransfers' , '3_1','linkList');"
+                >
+                    Последние трансферы
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/statistik/saisontransfers"
+                    title="Топ-трансферы"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/statistik/saisontransfers' , '3_2','linkList');"
+                >
+                    Топ-трансферы
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/aktuell/newsarchiv"
+                    title="Все новости"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/aktuell/newsarchiv' , '3_3','linkList');"
+                >
+                    Все новости
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/whatsMyValue"
+                    title="What's my value?"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/whatsMyValue' , '3_4','linkList');"
+                >
+                    What's my value?
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/obzor-sluhov/detail/forum/154"
+                    title="Обзор слухов"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/obzor-sluhov/detail/forum/154' , '3_5','linkList');"
+                >
+                    Обзор слухов
+                </a>
+                    </li>
+    </ul>
+                                            <ul
+    class="tm-link-list-unordered   recommendation__links"
+>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/spieler-statistik/wertvollstespieler/marktwertetop"
+                    title="Самые дорогие игроки в мире"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/spieler-statistik/wertvollstespieler/marktwertetop' , '3_6','linkList');"
+                >
+                    Самые дорогие игроки в мире
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/premier-liga/marktwerte/wettbewerb/UKR1"
+                    title="Самые дорогие игроки Премьер-Лиги"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/premier-liga/marktwerte/wettbewerb/UKR1' , '3_7','linkList');"
+                >
+                    Самые дорогие игроки Премьер-Лиги
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/statistik/endendevertraege"
+                    title="Контракты заканчиваются"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/statistik/endendevertraege' , '3_8','linkList');"
+                >
+                    Контракты заканчиваются
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/statistik/weltrangliste"
+                    title="FIFA World Ranking"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/statistik/weltrangliste' , '3_9','linkList');"
+                >
+                    FIFA World Ranking
+                </a>
+                    </li>
+            <li
+            class="tm-link-list-item"
+        >
+                            <a
+                    class="tm-link__arrow  "
+                    href="/statistik/vertragslosespieler"
+                    title="Свободные агенты"
+                    target="_self"
+                    onclick="tmEvent('recommendations_recommendation', '/statistik/vertragslosespieler' , '3_10','linkList');"
+                >
+                    Свободные агенты
+                </a>
+                    </li>
+    </ul>
+                        </div>
+
+    </section>
+                                                                        
+        
+    
+                
+                                    <section class="tm-button-list__wrapper tm-button-list__wrapper--full  tm-button-list__mobile"><span class="tm-discover__h2">Агенты игроков</span><ul class="tm-button-list"><li><a
+                        href="/agent-support/beraterIndex/berater"
+                        title="Поддержка агентов"
+                        target="_self"
+                        class="tm-button-list__list-item tm-button-list__list-item--big tm-button-list__agent"
+                        onclick="tmEvent('recommendations_recommendation', '/agent-support/beraterIndex/berater' , '4_1', 'buttonList');"
+                    ><img
+                            src="https://tmsi.akamaized.net/rebrush/navigation/agent-support.webp"
+                            alt=""
+                            class="tm-button-list__image tm-button-list__image--big tm-button-list__image--country tm-button-list__image--border"
+                            width="54"
+                            height="36"
+                        >Поддержка<br>агентов</a></li><li><a
+                        href="/berater/beraterfirmenuebersicht/berater"
+                        title="Агентства игроков"
+                        target="_self"
+                        class="tm-button-list__list-item tm-button-list__list-item--big tm-button-list__agent"
+                        onclick="tmEvent('recommendations_recommendation', '/berater/beraterfirmenuebersicht/berater' , '4_2', 'buttonList');"
+                    ><img
+                            src="https://tmsi.akamaized.net/rebrush/navigation/agent-statistic.webp"
+                            alt=""
+                            class="tm-button-list__image tm-button-list__image--big tm-button-list__image--country tm-button-list__image--border"
+                            width="54"
+                            height="36"
+                        >Агентства<br>игроков</a></li><li><a
+                        href="/premium-service/berater"
+                        title="Премиум-сервис"
+                        target="_self"
+                        class="tm-button-list__list-item tm-button-list__list-item--big tm-button-list__agent"
+                        onclick="tmEvent('recommendations_recommendation', '/premium-service/berater' , '4_3', 'buttonList');"
+                    ><img
+                            src="https://tmsi.akamaized.net/rebrush/navigation/premium-service.webp"
+                            alt=""
+                            class="tm-button-list__image tm-button-list__image--big tm-button-list__image--country tm-button-list__image--border"
+                            width="54"
+                            height="36"
+                        >Премиум-<br>сервис</a></li></ul></section>
+                                                                                
+                    </div>
+        
+    </div>
+                                                </div>
+                </div>
+            </nav>
+
+            <div class="quick-select-wrapper">
+    
+    <tm-quick-select defaultCountry="141" defaultCompetition="RU1" defaultClub="2410" defaultPlayer="" dropdown-visible="" translations='{"home":"\u0414\u043e\u043c\u0430\u0448\u043d\u044f\u044f \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0430","country":"\u0421\u0442\u0440\u0430\u043d\u0430","competition":"\u0422\u0443\u0440\u043d\u0438\u0440","club":"\u041a\u043b\u0443\u0431(\u044b)","player":"\u0418\u0433\u0440\u043e\u043a(\u0438)","attack":"\u041d\u0430\u043f\u0430\u0434\u0435\u043d\u0438\u0435","midfield":"\u041f\u043e\u043b\u0443\u0437\u0430\u0449\u0438\u0442\u0430","defense":"\u0417\u0430\u0449\u0438\u0442\u0430","goalkeeper":"\u0412\u0440\u0430\u0442\u0430\u0440\u044c"}'>
+    </tm-quick-select>
+</div>
+
+            
+        
+        <div class="ad-placement-note ad-placement-background werbung werbung-billboard"  data-ad-placement-note="Реклама">
+  <div id="d_top_1" style="min-width: 1024px; min-height: 250px;">
+  </div>
+</div>
+
+
+        
+        <main id="tm-main">
+            <header class="data-header">
+    <div class="data-header__headline-container">
+        <h1 class="data-header__headline-wrapper data-header__headline-wrapper--oswald">
+                        ЦСКА Москва        </h1>
+    </div>
+    <div class="data-header__badge-container">
+                                    <a href="/cska-moskva/erfolge/verein/2410" title="UEFA Cup Winner" onClick="tmEvent('vereinsprofil', 'click', 'erfolge');" class="data-header__success-data">
+                                            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/erfolge/header/7.png?lm=1791356617" title="UEFA Cup Winner" alt="UEFA Cup Winner" class="data-header__success-image lazy lazy" />                        
+                    <span class="data-header__success-number">
+                        1                    </span>
+                </a>
+                                <a href="/cska-moskva/erfolge/verein/2410" title="Чемпион России" onClick="tmEvent('vereinsprofil', 'click', 'erfolge');" class="data-header__success-data">
+                                            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/erfolge/header/195.png?lm=1791356685" title="Чемпион России" alt="Чемпион России" class="data-header__success-image lazy lazy" />                        
+                    <span class="data-header__success-number">
+                        6                    </span>
+                </a>
+                                <a href="/cska-moskva/erfolge/verein/2410" title="Обладатель Кубка России" onClick="tmEvent('vereinsprofil', 'click', 'erfolge');" class="data-header__success-data">
+                                            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/erfolge/header/196.png?lm=1791356686" title="Обладатель Кубка России" alt="Обладатель Кубка России" class="data-header__success-image lazy lazy" />                        
+                    <span class="data-header__success-number">
+                        9                    </span>
+                </a>
+                                <a href="/cska-moskva/erfolge/verein/2410" title="Обладатель Суперкубка России" onClick="tmEvent('vereinsprofil', 'click', 'erfolge');" class="data-header__success-data">
+                                            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/erfolge/header/468.png?lm=1791356686" title="Обладатель Суперкубка России" alt="Обладатель Суперкубка России" class="data-header__success-image lazy lazy" />                        
+                    <span class="data-header__success-number">
+                        8                    </span>
+                </a>
+                                <a href="/cska-moskva/erfolge/verein/2410" title="Чемпион Советского Союза" onClick="tmEvent('vereinsprofil', 'click', 'erfolge');" class="data-header__success-data">
+                                            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/erfolge/header/285.png?lm=1791356707" title="Чемпион Советского Союза" alt="Чемпион Советского Союза" class="data-header__success-image lazy lazy" />                        
+                    <span class="data-header__success-number">
+                        7                    </span>
+                </a>
+                                                                <a href="/cska-moskva/erfolge/verein/2410"
+                       title="Все титулы и победы"
+                       onClick="tmEvent('vereinsprofil', 'click', 'erfolge');"
+                       class="data-header__success-more"
+                    >
+                    </a>
+                                                    </div>
+            <div class="data-header__box--big">
+            <a class="data-header__box__club-link" href="/premier-liga/startseite/wettbewerb/RU1">
+                                    <img srcset="
+                                    https://img.a.transfermarkt.technology/logo/homepageNewsLogo80x80/ru1.png?lm=1789377135 1x,
+                                    https://img.a.transfermarkt.technology/logo/homepageWappen150x150/ru1.png?lm=1789377135 2x
+                                " alt="Премьер-лига" height="80" width="80" />
+                                </a>
+            <div class="data-header__club-info">
+                <span class="data-header__club" itemprop="affiliation">
+                    <a href="/premier-liga/startseite/wettbewerb/RU1">
+                        Премьер-лига                    </a>
+                </span>
+                                        <span class="data-header__label">
+                            <strong>Место в лиге:</strong>                            <span class="data-header__content">
+                                <a href="/premier-liga/startseite/wettbewerb/RU1">
+                                    <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/flagge/tiny/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen vm lazy lazy" />Первая лига
+                                </a>
+                            </span>
+                        </span>
+                                            <span class="data-header__label">
+                            Место:
+                            <span class="data-header__content">
+                                <a href="/premier-liga/tabelle/wettbewerb/RU1" title="Таблица лиги">5</a>                                </a>
+                            </span>
+                        </span>
+                        <span class="data-header__label">
+                            В лиге с:
+                            <span class="data-header__content">
+                                <a href="/cska-moskva/platzierungen/verein/2410" title="">15 года/лет</a>
+                            </span>
+                        </span>
+                                </div>
+        </div>
+            <div class="data-header__profile-container">
+                    <img src="https://img.a.transfermarkt.technology/wappen/head/2410.png?lm=1789459296" title="ЦСКА Москва" alt="ЦСКА Москва" class="" />            </div>
+            <div class="data-header__box--small">
+
+                        <a href="/cska-moskva/kader/verein/2410" class="data-header__market-value-wrapper">125,8 <span class="waehrung">млн €</span>            <p class="data-header__last-update">
+                Общая стоимость            </p>
+            </a>
+        </div>
+            <div class="data-header__info-box ">
+        <div class="data-header__details">
+            <ul class="data-header__items">
+                <li class="data-header__label">
+                    Игроков в заявке:
+                    <span itemprop="dataItem" class="data-header__content">
+                        29                    </span>
+                </li>
+                <li class="data-header__label">
+                    Средний возраст:
+                    <span itemprop="dataItem" class="data-header__content">
+                        24,8                    </span>
+                </li>
+                <li class="data-header__label">
+                    Легионеры:
+                    <span itemprop="dataItem" class="data-header__content">
+                        <a href="/cska-moskva/legionaere/verein/2410">10</a>&nbsp;&nbsp;<span class="tabellenplatz">34,5 %</span>                    </span>
+                </li>
+            </ul>
+            <ul class="data-header__items">
+                                    <li class="data-header__label">
+                        Действующие игроки сборных:
+                        <span itemprop="dataItem" class="data-header__content">
+                            <a href="/cska-moskva/nationalspieler/verein/2410">9</a>                        </span>
+                    </li>
+                    <li class="data-header__label">
+                        Стадион:
+                        <span itemprop="dataItem" class="data-header__content">
+                            <a title="ЦСКА Москва" href="/zska-moskau/stadion/verein/2410">VEB Arena</a>&nbsp;&nbsp;<span class="tabellenplatz">30.114 места</span>                        </span>
+                    </li>
+                    <li class="data-header__label">
+                        Текущий трансферный баланс:
+                        <span itemprop="dataItem" class="data-header__content">
+                                                        <span class="redtext">
+                                <a class="redtext" href="/cska-moskva/transfers/verein/2410/saison_id/2026">-4,7 млн €</a>                            </span>
+                    </li>
+                            </ul>
+        </div>
+    </div>
+            <div class="data-header__toggle">
+            <div class="data-header__toggle-icon">+</div>
+            <ul class="data-header__list-clubs">
+                <li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/2410.png?lm=1789459296" title="ЦСКА Москва" alt="ЦСКА Москва" class="tiny_wappen" /><span><a title="ЦСКА Москва" href="/zska-moskau/startseite/verein/2410">ЦСКА Москва</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/45324.png?lm=1789461940" title="ЦСКА 2 Москва" alt="ЦСКА 2 Москва" class="tiny_wappen" /><span><a title="ЦСКА 2 Москва" href="/zska-2-moskau/startseite/verein/45324">ЦСКА 2 Москва</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/45549.png?lm=1789461956" title="ЦСКА-Д Москва" alt="ЦСКА-Д Москва" class="tiny_wappen" /><span><a title="ЦСКА-Д Москва" href="/zska-d-moskau/startseite/verein/45549">ЦСКА-Д Москва</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/11755.png?lm=1789459779" title="ЦСКА Москва II" alt="ЦСКА Москва II" class="tiny_wappen" /><span><a title="ЦСКА Москва II" href="/zska-moskau-ii/startseite/verein/11755">ЦСКА Москва II</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/14309.png?lm=1789459877" title="Академия ЦСКА Москва U17" alt="Академия ЦСКА Москва U17" class="tiny_wappen" /><span><a title="Академия ЦСКА Москва U17" href="/akademia-zska-moskau/startseite/verein/14309">Академия ЦСКА Москва U17</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/84698.png?lm=1789464830" title="Академия ЦСКА Москва U16" alt="Академия ЦСКА Москва U16" class="tiny_wappen" /><span><a title="Академия ЦСКА Москва U16" href="/akademia-zska-moskau-u16/startseite/verein/84698">Академия ЦСКА Москва U16</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/41599.png?lm=1789461668" title="ЦСКА Москва УЕФА U19" alt="ЦСКА Москва УЕФА U19" class="tiny_wappen" /><span><a title="ЦСКА Москва УЕФА U19" href="/zska-moskau-uefa-u19/startseite/verein/41599">ЦСКА Москва УЕФА U19</a></span>                    </li><li>
+                    <img src="https://img.a.transfermarkt.technology/wappen/tiny/118353.png?lm=1789467284" title="Академия ЦСКА Москва Юниоры" alt="Академия ЦСКА Москва Юниоры" class="tiny_wappen" /><span><a title="Академия ЦСКА Москва Юниоры" href="/akademia-zska-moskau-youth/startseite/verein/118353">Академия ЦСКА Москва Юниоры</a></span>                    </li>            </ul>
+        </div>
+    </header>
+<script type="text/javascript">
+   const headerLinkList = document.querySelector('.data-header__toggle');
+    if (headerLinkList) {
+        headerLinkList.addEventListener('click', () => {
+            headerLinkList.classList.toggle('data-header__toggle--active');
+        })
+    };
+</script>
+<a href="https://www.transfermarkt.world/s/gf45"
+        target="1"
+    class="db mt10"
+        onclick="tmEvent('banner', 'https://www.transfermarkt.world/s/gf45', 'd-day-banner');"
+>
+    <img
+        loading="lazy"
+        src="https://dzjovqk3zamsg.cloudfront.net/Datenscout_RU-Banner_Desktop_2026.jpg"
+        width="1034"
+        height="99"
+        alt="deadline-day banner"
+    >
+</a>
+
+<script type="text/javascript">
+    (() => {
+        const cookies = document.cookie
+            .split(';')
+            .map(c => c.trim().split('='))
+            .reduce((acc, [key, value]) => ({ ...acc, [key]: value }), {});
+        const isContentPassUser = cookies?._cpauthhint !== undefined;
+        if (isContentPassUser) {
+            const adNodes = document.querySelectorAll('.ad-placement-note');
+            adNodes.forEach(node => node.remove());
+        }
+    })();
+</script>
+
+<script type="text/javascript">
+    (() => {
+        // In-viewport impression tracking (TM-23876). The shared tracker in
+        // js/tm-viewport-tracking.js fires as soon as one pixel of the element
+        // intersects the viewport, which happens at page load while the banner
+        // is still hidden below the sticky header/ads. We track only once the
+        // banner is actually seen and fire the event only once per page view.
+        const links = document.querySelectorAll('.js-track-in-viewport');
+
+        links.forEach((link) => {
+            const track = () => {
+                if (link.__tmTracked || window.__tmBet365ImpressionTracked) {
+                    return;
+                }
+
+                // A page can hold more than one banner (e.g. per matchday,
+                // per tab pane). The event carries no dimension, so it is only
+                // fired once per page view.
+                link.__tmTracked = true;
+                window.__tmBet365ImpressionTracked = true;
+
+                try {
+                    if (window.tmEvent) {
+                        window.tmEvent(
+                            link.getAttribute('data-tracking-category') || 'werbung',
+                            link.getAttribute('data-tracking-action') || 'in-viewport',
+                            link.getAttribute('data-tracking-label') || 'bet365-cl-banner'
+                        );
+                    }
+                } catch (e) {}
+            };
+
+            if (typeof IntersectionObserver === 'undefined') {
+                track();
+
+                return;
+            }
+
+            const observer = new IntersectionObserver((entries) => {
+                if (entries[0].isIntersecting) {
+                    track();
+                    observer.disconnect();
+                }
+            }, { threshold: 0 });
+
+            observer.observe(link);
+        });
+    })();
+</script>
+<tm-subnavigation
+    controller="verein"
+    id="2410"
+    season="2026"
+    section="verein"
+    style="display: block; margin: 0 5px;">
+</tm-subnavigation>
+<div class="row">
+    <div class="large-8 columns">
+            <script async src="/js/custom/tm-track-links.min.js" type="module"></script>
+    <div class="box">
+        <h2 class="content-box-headline">
+            Команда ЦСКА Москва
+                    </h2>
+        <div id="statistik-infoblock">
+                            <p class="info-content">
+                    Страница подробно отображает состав, включая такую информацию об игроках, как возраст, национальность, детали контракта и рыночная стоимость.                 </p>
+                            <div class="content">
+                <form action="/cska-moskva/kader/verein/2410/plus/0/galerie/0" method="get">                    <div class="row">
+                        <div class="large-12 columns">
+                            <table class="auflistung">
+                                <tbody>
+                                <tr>
+                                    <td>
+                                        Выбрать сезон                                    </td>
+                                    <td>
+                                        <div class="inline-select">
+                                            <select name="saison_id"
+                                                    data-placeholder="Выберите сезон"
+                                                    class="chzn-select" tabindex="0">
+                                                                                                    <option
+                                                         selected="selected"value="2026">26/27                                                    </option>
+                                                                                                    <option
+                                                        value="2025">25/26                                                    </option>
+                                                                                                    <option
+                                                        value="2024">24/25                                                    </option>
+                                                                                                    <option
+                                                        value="2023">23/24                                                    </option>
+                                                                                                    <option
+                                                        value="2022">22/23                                                    </option>
+                                                                                                    <option
+                                                        value="2021">21/22                                                    </option>
+                                                                                                    <option
+                                                        value="2020">20/21                                                    </option>
+                                                                                                    <option
+                                                        value="2019">19/20                                                    </option>
+                                                                                                    <option
+                                                        value="2018">18/19                                                    </option>
+                                                                                                    <option
+                                                        value="2017">17/18                                                    </option>
+                                                                                                    <option
+                                                        value="2016">16/17                                                    </option>
+                                                                                                    <option
+                                                        value="2015">15/16                                                    </option>
+                                                                                                    <option
+                                                        value="2014">14/15                                                    </option>
+                                                                                                    <option
+                                                        value="2013">13/14                                                    </option>
+                                                                                                    <option
+                                                        value="2012">12/13                                                    </option>
+                                                                                                    <option
+                                                        value="2011">11/12                                                    </option>
+                                                                                                    <option
+                                                        value="2010">10/11                                                    </option>
+                                                                                                    <option
+                                                        value="2009">09/10                                                    </option>
+                                                                                                    <option
+                                                        value="2008">08/09                                                    </option>
+                                                                                                    <option
+                                                        value="2007">07/08                                                    </option>
+                                                                                                    <option
+                                                        value="2006">06/07                                                    </option>
+                                                                                                    <option
+                                                        value="2005">05/06                                                    </option>
+                                                                                                    <option
+                                                        value="2004">04/05                                                    </option>
+                                                                                                    <option
+                                                        value="2003">03/04                                                    </option>
+                                                                                                    <option
+                                                        value="2002">02/03                                                    </option>
+                                                                                                    <option
+                                                        value="2001">01/02                                                    </option>
+                                                                                                    <option
+                                                        value="2000">00/01                                                    </option>
+                                                                                                    <option
+                                                        value="1999">99/00                                                    </option>
+                                                                                                    <option
+                                                        value="1998">98/99                                                    </option>
+                                                                                                    <option
+                                                        value="1997">97/98                                                    </option>
+                                                                                                    <option
+                                                        value="1996">96/97                                                    </option>
+                                                                                                    <option
+                                                        value="1995">95/96                                                    </option>
+                                                                                                    <option
+                                                        value="1994">94/95                                                    </option>
+                                                                                                    <option
+                                                        value="1993">93/94                                                    </option>
+                                                                                                    <option
+                                                        value="1992">92/93                                                    </option>
+                                                                                                    <option
+                                                        value="1991">91/92                                                    </option>
+                                                                                                    <option
+                                                        value="1990">90/91                                                    </option>
+                                                                                                    <option
+                                                        value="1989">89/90                                                    </option>
+                                                                                                    <option
+                                                        value="1988">88/89                                                    </option>
+                                                                                                    <option
+                                                        value="1987">87/88                                                    </option>
+                                                                                                    <option
+                                                        value="1986">86/87                                                    </option>
+                                                                                                    <option
+                                                        value="1985">85/86                                                    </option>
+                                                                                                    <option
+                                                        value="1984">84/85                                                    </option>
+                                                                                                    <option
+                                                        value="1983">83/84                                                    </option>
+                                                                                                    <option
+                                                        value="1982">82/83                                                    </option>
+                                                                                                    <option
+                                                        value="1981">81/82                                                    </option>
+                                                                                                    <option
+                                                        value="1980">80/81                                                    </option>
+                                                                                                    <option
+                                                        value="1979">79/80                                                    </option>
+                                                                                                    <option
+                                                        value="1978">78/79                                                    </option>
+                                                                                                    <option
+                                                        value="1977">77/78                                                    </option>
+                                                                                                    <option
+                                                        value="1976">76/77                                                    </option>
+                                                                                                    <option
+                                                        value="1975">75/76                                                    </option>
+                                                                                                    <option
+                                                        value="1974">74/75                                                    </option>
+                                                                                                    <option
+                                                        value="1973">73/74                                                    </option>
+                                                                                                    <option
+                                                        value="1972">72/73                                                    </option>
+                                                                                                    <option
+                                                        value="1971">71/72                                                    </option>
+                                                                                                    <option
+                                                        value="1970">70/71                                                    </option>
+                                                                                                    <option
+                                                        value="1969">69/70                                                    </option>
+                                                                                                    <option
+                                                        value="1968">68/69                                                    </option>
+                                                                                                    <option
+                                                        value="1967">67/68                                                    </option>
+                                                                                                    <option
+                                                        value="1966">66/67                                                    </option>
+                                                                                                    <option
+                                                        value="1965">65/66                                                    </option>
+                                                                                                    <option
+                                                        value="1964">64/65                                                    </option>
+                                                                                                    <option
+                                                        value="1963">63/64                                                    </option>
+                                                                                                    <option
+                                                        value="1962">62/63                                                    </option>
+                                                                                                    <option
+                                                        value="1961">61/62                                                    </option>
+                                                                                                    <option
+                                                        value="1960">60/61                                                    </option>
+                                                                                                    <option
+                                                        value="1959">59/60                                                    </option>
+                                                                                                    <option
+                                                        value="1958">58/59                                                    </option>
+                                                                                                    <option
+                                                        value="1957">57/58                                                    </option>
+                                                                                                    <option
+                                                        value="1956">56/57                                                    </option>
+                                                                                                    <option
+                                                        value="1955">55/56                                                    </option>
+                                                                                                    <option
+                                                        value="1954">54/55                                                    </option>
+                                                                                                    <option
+                                                        value="1953">53/54                                                    </option>
+                                                                                                    <option
+                                                        value="1951">51/52                                                    </option>
+                                                                                                    <option
+                                                        value="1950">50/51                                                    </option>
+                                                                                                    <option
+                                                        value="1949">49/50                                                    </option>
+                                                                                                    <option
+                                                        value="1948">48/49                                                    </option>
+                                                                                                    <option
+                                                        value="1947">47/48                                                    </option>
+                                                                                                    <option
+                                                        value="1946">46/47                                                    </option>
+                                                                                                    <option
+                                                        value="1945">45/46                                                    </option>
+                                                                                                    <option
+                                                        value="1944">44/45                                                    </option>
+                                                                                                    <option
+                                                        value="1943">43/44                                                    </option>
+                                                                                                    <option
+                                                        value="1940">40/41                                                    </option>
+                                                                                                    <option
+                                                        value="1939">39/40                                                    </option>
+                                                                                                    <option
+                                                        value="1938">38/39                                                    </option>
+                                                                                                    <option
+                                                        value="1937">37/38                                                    </option>
+                                                                                                    <option
+                                                        value="1936">36/37                                                    </option>
+                                                                                                    <option
+                                                        value="1935">35/36                                                    </option>
+                                                                                            </select>
+                                        </div>
+                                    </td>
+                                    <td>
+                                        <input type="submit" class="small button"
+                                               value="Показать">
+                                    </td>
+                                </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                    </form>
+                                </div>
+        </div>
+        
+<div class="tm-tabs">
+    <a class="tm-tab tm-tab__active--parent" href="/cska-moskva/kader/verein/2410/saison_id/2026"><div class=" tm-tab__active"><span>Свернуть</span></div></a><a class="tm-tab" href="/cska-moskva/kader/verein/2410/saison_id/2026/plus/1"><div class=""><span>Подробнее</span></div></a><a class="tm-tab" href="/cska-moskva/kader/verein/2410/saison_id/2026/galerie/1"><div class=""><span>Галерея</span></div></a></div>
+        <div class="responsive-table">
+            <div id="yw1" class="grid-view">
+<div class="summary"></div>
+<table class="items">
+<thead>
+<tr>
+<th class="zentriert" id="yw1_c0"><a class="sort-link asc" href="/cska-moskva/kader/verein/2410/sort/trikotNumber.desc">#</a></th><th id="yw1_c1"><a class="sort-link" href="/cska-moskva/kader/verein/2410/sort/name">Игрок(и)</a></th><th class="zentriert" id="yw1_c2"><a class="sort-link" href="/cska-moskva/kader/verein/2410/sort/age">Возраст</a></th><th class="zentriert" id="yw1_c3">Нац.</th><th class="zentriert" id="yw1_c4"><a class="sort-link" href="/cska-moskva/kader/verein/2410/sort/contractEndTimestamp">Контракт</a></th><th class="rechts" id="yw1_c5"><a class="sort-link desc" href="/cska-moskva/kader/verein/2410/sort/marketValueRaw">Стоимость</a></th></tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Torwart" title="Вратарь"><div class=rn_nummer>39</div></td><td class="posrela"><span class="wechsel-kader-wappen hide-for-small"><a title="Пришел из: Балтика Калининград; Дата: 28 июля 2026 г.; Компенсация: 2,0 млн €" href="/baltika-kaliningrad/startseite/verein/2741/saison_id/2026"><img src="https://img.a.transfermarkt.technology/wappen/kaderquad/2741.png?lm=1789459313" title="Балтика Калининград" alt="Балтика Калининград" class="" /></a></span><a title="Пришел из: Балтика Калининград; Дата: 28 июля 2026 г.; Компенсация: 2,0 млн €" class="hide-for-small" href="/baltika-kaliningrad/startseite/verein/2741/saison_id/2026"><img src="/images/icons/zugang_beta_kader.png" class="wechsel-symbol" width="19px" height="19px" /></a>
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/526448-1789566182.png?lm=4711" title="Максим  Бориско " alt="Максим  Бориско " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/maksim-borisko/profil/spieler/526448">
+                Максим  Бориско             </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Вратарь        </td>
+    </tr>
+</table>
+</td><td class="zentriert">26</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/maksim-borisko/marktwertverlauf/spieler/526448">2,0 млн €</a> <span title="Предыдущая стоимость: 2,0 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Torwart" title="Вратарь"><div class=rn_nummer>49</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/555146-1789566289.png?lm=4711" title="Владислав Тороп " alt="Владислав Тороп " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/vladislav-torop/profil/spieler/555146">
+                Владислав Тороп             </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Вратарь        </td>
+    </tr>
+</table>
+</td><td class="zentriert">23</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/vladislav-torop/marktwertverlauf/spieler/555146">1,8 млн €</a> <span title="Предыдущая стоимость: 2,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Torwart" title="Вратарь"><div class=rn_nummer>35</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/15570-1789566041.png?lm=4711" title="Игорь  Акинфеев " alt="Игорь  Акинфеев " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/igor-akinfeev/profil/spieler/15570">
+                Игорь  Акинфеев <span title="Капитан" class="kapitaenicon-table icons_sprite">&nbsp;</span><span title="Воспаление - Сроки возвращения неизвестны" class="verletzt-table icons_sprite">&nbsp;</span>            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Вратарь        </td>
+    </tr>
+</table>
+</td><td class="zentriert">40</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2027 г.</td><td class="rechts hauptlink"><a href="/igor-akinfeev/marktwertverlauf/spieler/15570">1,0 млн €</a> <span title="Предыдущая стоимость: 1,0 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Torwart" title="Вратарь"><div class=rn_nummer>85</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/864314-1789566633.png?lm=4711" title="Егор Бесаев" alt="Егор Бесаев" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/egor-besaev/profil/spieler/864314">
+                Егор Бесаев            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Вратарь        </td>
+    </tr>
+</table>
+</td><td class="zentriert">20</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2027 г.</td><td class="rechts hauptlink">-</td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Torwart" title="Вратарь"><div class=rn_nummer>99</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/960578-1789566352.png?lm=4711" title="Николай  Баровский" alt="Николай  Баровский" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/nikolaj-barovskij/profil/spieler/960578">
+                Николай  Баровский            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Вратарь        </td>
+    </tr>
+</table>
+</td><td class="zentriert">20</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2027 г.</td><td class="rechts hauptlink">-</td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>79</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/1131030-1789566930.png?lm=4711" title="Кирилл  Данилов " alt="Кирилл  Данилов " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/kirill-danilov/profil/spieler/1131030">
+                Кирилл  Данилов             </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центр. защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">19</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">31 дек. 2029 г.</td><td class="rechts hauptlink"><a href="/kirill-danilov/marktwertverlauf/spieler/1131030">9,0 млн €</a> <span title="Предыдущая стоимость: 7,0 млн €" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>4</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/671145-1789566850.png?lm=4711" title="João Victor" alt="João Victor" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/joao-victor/profil/spieler/671145">
+                João Victor            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центр. защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">28</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/26.png?lm=1791356387" title="Бразилия" alt="Бразилия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/joao-victor/marktwertverlauf/spieler/671145">3,5 млн €</a> <span title="Предыдущая стоимость: 4,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>90</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/624340-1789566751.png?lm=4711" title="Матвей Лукин" alt="Матвей Лукин" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/matvej-lukin/profil/spieler/624340">
+                Матвей Лукин            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центр. защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">22</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">01 июня 2029 г.</td><td class="rechts hauptlink"><a href="/matvej-lukin/marktwertverlauf/spieler/624340">3,5 млн €</a> <span title="Предыдущая стоимость: 4,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>23</div></td><td class="posrela"><span class="wechsel-kader-wappen hide-for-small"><a title="Вернулся из аренды в Ахмат Грозный; Дата: 30 июня 2026 г.; Компенсация: Окончание аренды" href="/ahmat-groznyj/startseite/verein/3725/saison_id/2025"><img src="https://img.a.transfermarkt.technology/wappen/kaderquad/3725.png?lm=1789466559" title="Ахмат Грозный" alt="Ахмат Грозный" class="" /></a></span><a title="Вернулся из аренды в Ахмат Грозный; Дата: 30 июня 2026 г.; Компенсация: Окончание аренды" class="hide-for-small" href="/ahmat-groznyj/startseite/verein/3725/saison_id/2025"><img src="/images/icons/rueckkehr_beta_kader.png" class="wechsel-symbol" width="19px" height="19px" /></a>
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/917402-1789566973.png?lm=4711" title="Джамалутдин Абдулкадыров" alt="Джамалутдин Абдулкадыров" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/dzamalutdin-abdulkadyrov/profil/spieler/917402">
+                Джамалутдин Абдулкадыров            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центр. защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">21</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2028 г.</td><td class="rechts hauptlink"><a href="/dzamalutdin-abdulkadyrov/marktwertverlauf/spieler/917402">1,8 млн €</a> <span title="Предыдущая стоимость: 1,5 млн €" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>27</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/368468-1789566675.png?lm=4711" title="Moisés" alt="Moisés" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/moises/profil/spieler/368468">
+                Moisés<span title="Операция на крестообразной связке - Возвращение ожидается 20 марта 2027 г." class="verletzt-table icons_sprite">&nbsp;</span>            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Левый защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">31</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/26.png?lm=1791356387" title="Бразилия" alt="Бразилия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/moises/marktwertverlauf/spieler/368468">3,5 млн €</a> <span title="Предыдущая стоимость: 4,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>2</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/379249-1789566889.png?lm=4711" title="Matheus Reis" alt="Matheus Reis" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/matheus-reis/profil/spieler/379249">
+                Matheus Reis            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Левый защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">31</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/26.png?lm=1791356387" title="Бразилия" alt="Бразилия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/matheus-reis/marktwertverlauf/spieler/379249">1,8 млн €</a> <span title="Предыдущая стоимость: 2,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>21</div></td><td class="posrela"><span class="wechsel-kader-wappen hide-for-small"><a title="Пришел из: Динамо Махачкала; Дата: 02 сент. 2026 г.; Компенсация: 3,3 млн €" href="/dinamo-mahackala/startseite/verein/75231/saison_id/2026"><img src="https://img.a.transfermarkt.technology/wappen/kaderquad/75231.png?lm=1789464142" title="Динамо Махачкала" alt="Динамо Махачкала" class="" /></a></span><a title="Пришел из: Динамо Махачкала; Дата: 02 сент. 2026 г.; Компенсация: 3,3 млн €" class="hide-for-small" href="/dinamo-mahackala/startseite/verein/75231/saison_id/2026"><img src="/images/icons/zugang_beta_kader.png" class="wechsel-symbol" width="19px" height="19px" /></a>
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/863190-1790076661.png?lm=4711" title="Мохамед Аззи" alt="Мохамед Аззи" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/mohamed-azzi/profil/spieler/863190">
+                Мохамед Аззи            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Правый защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">24</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/4.png?lm=1791356387" title="Алжир" alt="Алжир" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/mohamed-azzi/marktwertverlauf/spieler/863190">3,5 млн €</a> <span title="Предыдущая стоимость: 2,5 млн €" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Abwehr" title="Защитник"><div class=rn_nummer>22</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/245030-1789566792.png?lm=4711" title="Милан Гайич" alt="Милан Гайич" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/milan-gajic/profil/spieler/245030">
+                Милан Гайич            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Правый защитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">30</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/215.png?lm=1791356397" title="Сербия" alt="Сербия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2027 г.</td><td class="rechts hauptlink"><a href="/milan-gajic/marktwertverlauf/spieler/245030">3,0 млн €</a> <span title="Предыдущая стоимость: 3,5 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>6</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/263905-1789567168.png?lm=4711" title="Дмитрий Баринов " alt="Дмитрий Баринов " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/dmitrij-barinov/profil/spieler/263905">
+                Дмитрий Баринов <span title="Травма крестообразных связок - Сроки возвращения неизвестны" class="verletzt-table icons_sprite">&nbsp;</span>            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Опорный полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">30</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/dmitrij-barinov/marktwertverlauf/spieler/263905">7,0 млн €</a> <span title="Предыдущая стоимость: 7,0 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>52</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/917403-1789567385.png?lm=4711" title="Артём Бандикян" alt="Артём Бандикян" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/artem-bandikan/profil/spieler/917403">
+                Артём Бандикян            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Опорный полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">21</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/10.png?lm=1791356387" title="Армения" alt="Армения" class="flaggenrahmen" /><br /><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2028 г.</td><td class="rechts hauptlink"><a href="/artem-bandikan/marktwertverlauf/spieler/917403">750 тыс. €</a> <span title="Предыдущая стоимость: 750 тыс. €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>31</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/651580-1789567069.png?lm=4711" title="Матвей Кисляк " alt="Матвей Кисляк " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/matvej-kislak/profil/spieler/651580">
+                Матвей Кисляк             </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центр. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">21</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/matvej-kislak/marktwertverlauf/spieler/651580">28,0 млн €</a> <span title="Предыдущая стоимость: 25,0 млн €" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>10</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/419845-1789567107.png?lm=4711" title="Иван  Обляков" alt="Иван  Обляков" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/ivan-oblakov/profil/spieler/419845">
+                Иван  Обляков            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центр. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">28</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/ivan-oblakov/marktwertverlauf/spieler/419845">10,0 млн €</a> <span title="Предыдущая стоимость: 10,0 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>3</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/372535-1789567252.png?lm=4711" title="Данил Круговой" alt="Данил Круговой" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/danil-krugovoj/profil/spieler/372535">
+                Данил Круговой            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Левый полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">28</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/danil-krugovoj/marktwertverlauf/spieler/372535">7,0 млн €</a> <span title="Предыдущая стоимость: 6,0 млн €" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>7</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/1127813-1789567209.png?lm=4711" title="Matheus Alves" alt="Matheus Alves" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/matheus-alves/profil/spieler/1127813">
+                Matheus Alves            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Атак. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">21</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/26.png?lm=1791356387" title="Бразилия" alt="Бразилия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/matheus-alves/marktwertverlauf/spieler/1127813">5,0 млн €</a> <span title="Предыдущая стоимость: 6,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>18</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/720287-1789567293.png?lm=4711" title="Данила  Козлов" alt="Данила  Козлов" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/danila-kozlov/profil/spieler/720287">
+                Данила  Козлов            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Атак. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">21</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/danila-kozlov/marktwertverlauf/spieler/720287">2,5 млн €</a> <span title="Предыдущая стоимость: 3,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>19</div></td><td class="posrela"><span class="wechsel-kader-wappen hide-for-small"><a title="Пришел из: Крылья Советов Самара; Дата: 09 сент. 2026 г.; Компенсация: 1,0 млн €" href="/kryla-sovetov-samara/startseite/verein/2696/saison_id/2026"><img src="https://img.a.transfermarkt.technology/wappen/kaderquad/2696.png?lm=1788436088" title="Крылья Советов Самара" alt="Крылья Советов Самара" class="" /></a></span><a title="Пришел из: Крылья Советов Самара; Дата: 09 сент. 2026 г.; Компенсация: 1,0 млн €" class="hide-for-small" href="/kryla-sovetov-samara/startseite/verein/2696/saison_id/2026"><img src="/images/icons/zugang_beta_kader.png" class="wechsel-symbol" width="19px" height="19px" /></a>
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/371627-1790076621.png?lm=4711" title="Иван  Олейников" alt="Иван  Олейников" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/ivan-olejnikov/profil/spieler/371627">
+                Иван  Олейников            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Атак. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">28</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/ivan-olejnikov/marktwertverlauf/spieler/371627">2,5 млн €</a> <span title="Предыдущая стоимость: 2,5 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>20</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/1012421-1789567336.png?lm=4711" title="Матия  Попович" alt="Матия  Попович" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/matia-popovic/profil/spieler/1012421">
+                Матия  Попович            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Атак. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">20</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/215.png?lm=1791356397" title="Сербия" alt="Сербия" class="flaggenrahmen" /><br /><img src="https://img.a.transfermarkt.technology/flagge/verysmall/40.png?lm=1791356388" title="Германия" alt="Германия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2028 г.</td><td class="rechts hauptlink"><a href="/matia-popovic/marktwertverlauf/spieler/1012421">2,5 млн €</a> <span title="Предыдущая стоимость: 2,5 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Mittelfeld" title="Полузащитник"><div class=rn_nummer>84</div></td><td class="posrela"><span class="wechsel-kader-wappen hide-for-small"><a title="Перешел в: Без клуба; дата: 01 янв. 2027 г.; компенсация: -" href="/bez-kluba/kadernaechstesaison/verein/515/saison_id/2026"><img src="https://img.a.transfermarkt.technology/wappen/kaderquad/515.png?lm=1789459197" title="Без клуба" alt="Без клуба" class="" /></a></span><a title="Перешел в: Без клуба; дата: 01 янв. 2027 г.; компенсация: -" class="hide-for-small" href="/bez-kluba/kadernaechstesaison/verein/515/saison_id/2026"><img src="/images/icons/abgang_beta_kader.png" class="wechsel-symbol" width="19px" height="19px" /></a>
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/846478-1664938413.png?lm=4711" title="Александр  Вакулич" alt="Александр  Вакулич" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/aleksandr-vakulic/profil/spieler/846478">
+                Александр  Вакулич            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Атак. полузащитник        </td>
+    </tr>
+</table>
+</td><td class="zentriert">20</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">31 дек. 2026 г.</td><td class="rechts hauptlink"><a href="/aleksandr-vakulic/marktwertverlauf/spieler/846478">100 тыс. €</a> <span title="Предыдущая стоимость: -" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Sturm" title="Нападающий"><div class=rn_nummer>62</div></td><td class="posrela"><span class="wechsel-kader-wappen hide-for-small"><a title="Внутренний переход: ЦСКА Москва II; дата: 01 июля 2026 г." href="/cska-moskva-ii/startseite/verein/11755/saison_id/2026"><img src="https://img.a.transfermarkt.technology/wappen/kaderquad/11755.png?lm=1789466979" title="ЦСКА Москва II" alt="ЦСКА Москва II" class="" /></a></span><a title="Внутренний переход: ЦСКА Москва II; дата: 01 июля 2026 г." class="hide-for-small" href="/cska-moskva-ii/startseite/verein/11755/saison_id/2026"><img src="/images/icons/zugang_beta_kader.png" class="wechsel-symbol" width="19px" height="19px" /></a>
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/1242657-1789567633.png?lm=4711" title="Имран  Фиров" alt="Имран  Фиров" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/imran-firov/profil/spieler/1242657">
+                Имран  Фиров            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Левый Вингер        </td>
+    </tr>
+</table>
+</td><td class="zentriert">18</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2029 г.</td><td class="rechts hauptlink"><a href="/imran-firov/marktwertverlauf/spieler/1242657">500 тыс. €</a> <span title="Предыдущая стоимость: 500 тыс. €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Sturm" title="Нападающий"><div class=rn_nummer>17</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/865414-1789567437.png?lm=4711" title="Кирилл  Глебов " alt="Кирилл  Глебов " class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/kirill-glebov/profil/spieler/865414">
+                Кирилл  Глебов             </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Правый Вингер        </td>
+    </tr>
+</table>
+</td><td class="zentriert">21</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/kirill-glebov/marktwertverlauf/spieler/865414">12,0 млн €</a> <span title="Предыдущая стоимость: 10,0 млн €" class="icons_sprite green-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Sturm" title="Нападающий"><div class=rn_nummer>37</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/1009031-1789567517.png?lm=4711" title="Henrique Carmo" alt="Henrique Carmo" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/henrique-carmo/profil/spieler/1009031">
+                Henrique Carmo            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Правый Вингер        </td>
+    </tr>
+</table>
+</td><td class="zentriert">20</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/26.png?lm=1791356387" title="Бразилия" alt="Бразилия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/henrique-carmo/marktwertverlauf/spieler/1009031">3,5 млн €</a> <span title="Предыдущая стоимость: 3,5 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Sturm" title="Нападающий"><div class=rn_nummer>32</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/851111-1789567482.png?lm=4711" title="Лусиано  Гонду" alt="Лусиано  Гонду" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/lusiano-gondu/profil/spieler/851111">
+                Лусиано  Гонду            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центральный нап.        </td>
+    </tr>
+</table>
+</td><td class="zentriert">25</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/9.png?lm=1791356387" title="Аргентина" alt="Аргентина" class="flaggenrahmen" /><br /><img src="https://img.a.transfermarkt.technology/flagge/verysmall/75.png?lm=1791356388" title="Италия" alt="Италия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/lusiano-gondu/marktwertverlauf/spieler/851111">6,0 млн €</a> <span title="Предыдущая стоимость: 7,0 млн €" class="icons_sprite red-arrow-ten"> </span></td></tr>
+<tr class="even">
+<td class="zentriert rueckennummer bg_Sturm" title="Нападающий"><div class=rn_nummer>11</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/654117-1789567561.png?lm=4711" title="Тамерлан Мусаев" alt="Тамерлан Мусаев" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/tamerlan-musaev/profil/spieler/654117">
+                Тамерлан Мусаев            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центральный нап.        </td>
+    </tr>
+</table>
+</td><td class="zentriert">25</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2028 г.</td><td class="rechts hauptlink"><a href="/tamerlan-musaev/marktwertverlauf/spieler/654117">2,0 млн €</a> <span title="Предыдущая стоимость: 2,0 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+<tr class="odd">
+<td class="zentriert rueckennummer bg_Sturm" title="Нападающий"><div class=rn_nummer>97</div></td><td class="posrela">
+<table class="inline-table">
+    <tr>
+        <td rowspan="2">
+            <img src="data:image/gif;base64,R0lGODlhAQABAIAAAMLCwgAAACH5BAAAAAAALAAAAAABAAEAAAICRAEAOw==" data-src="https://img.a.transfermarkt.technology/portrait/medium/1141473-1789567596.png?lm=4711" title="Максим  Воронов" alt="Максим  Воронов" class="bilderrahmen-fixed lazy lazy" />        </td>
+        <td class="hauptlink">
+            <a href="/maksim-voronov/profil/spieler/1141473">
+                Максим  Воронов            </a>
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Центральный нап.        </td>
+    </tr>
+</table>
+</td><td class="zentriert">19</td><td class="zentriert"><img src="https://img.a.transfermarkt.technology/flagge/verysmall/141.png?lm=1791356395" title="Россия" alt="Россия" class="flaggenrahmen" /></td><td class="zentriert">30 июня 2030 г.</td><td class="rechts hauptlink"><a href="/maksim-voronov/marktwertverlauf/spieler/1141473">2,0 млн €</a> <span title="Предыдущая стоимость: 2,0 млн €" class="icons_sprite grey-block-ten"> </span></td></tr>
+</tbody>
+</table>
+<div class="keys" style="display:none" title="/cska-moskva/kader/verein/2410"><span>39</span><span>49</span><span>35</span><span>85</span><span>99</span><span>79</span><span>4</span><span>90</span><span>23</span><span>27</span><span>2</span><span>21</span><span>22</span><span>6</span><span>52</span><span>31</span><span>10</span><span>3</span><span>7</span><span>18</span><span>19</span><span>20</span><span>84</span><span>62</span><span>17</span><span>37</span><span>32</span><span>11</span><span>97</span></div>
+</div>        </div>
+            </div>
+        </div>
+            <div class="large-4 columns">
+            <div class="ad-placement-note ad-placement-background werbung werbung-rectangle1"  data-ad-placement-note="Реклама">
+  <div id="d_side_1" style="min-width: 336px; min-height: 280px;">
+  </div>
+</div>
+<div class="box">
+    <span class="content-box-headline">детали команды по позициям</span>
+    <table>
+        <thead>
+        <tr>
+            <th colspan="2">Амплуа</th>
+            <th class="zentriert">&oslash;-Возраст</th>
+            <th class="rechts">Стоимость</th>
+            <th class="rechts">&oslash;-Стоимость</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td class="bg_Torwart ma_pos">&nbsp;</td>
+            <td class="hauptlink">Вратарь</td>
+            <td class="zentriert">26,4</td>
+            <td class="rechts">4,8 млн €</td>
+            <td class="rechts">960 тыс. €</td>
+        </tr>
+        <tr>
+            <td class="bg_Abwehr ma_pos">&nbsp;</td>
+            <td class="hauptlink">Защитник</td>
+            <td class="zentriert">26,5</td>
+            <td class="rechts">29,6 млн €</td>
+            <td class="rechts">3,7 млн €</td>
+        </tr>
+            <td class="bg_Mittelfeld ma_pos">&nbsp;</td>
+            <td class="hauptlink">Полузащитник</td>
+            <td class="zentriert">24,4</td>
+            <td class="rechts">65,4 млн €</td>
+            <td class="rechts">6,5 млн €</td>
+        <tr>
+            <td class="bg_Sturm ma_pos">&nbsp;</td>
+            <td class="hauptlink">Нападающий</td>
+            <td class="zentriert">21,7</td>
+            <td class="rechts">26,0 млн €</td>
+            <td class="rechts">4,3 млн €</td>
+        </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td class="rechts" colspan="2">Всего:</td>
+                <td class="zentriert">24,8</td>
+                <td class="rechts">125,8 млн €</td>
+                <td class="rechts">4,3 млн €</td>
+            </tr>
+        </tfoot>
+    </table>
+</div>
+<div class="ad-placement-note ad-placement-background werbung werbung-rectangle2"  data-ad-placement-note="Реклама">
+  <div id="d_side_2" style="min-width: 336px; min-height: 280px;">
+  </div>
+</div>
+        </div>
+        </div>
+
+<script async src="/js/custom/tm-track-links.min.js" type="module"></script>
+<div class="ad-placement-note ad-placement-background werbung werbung-fullsize_contentad"  data-ad-placement-note="Реклама">
+  <div id="d_bottom_1" style="min-width: 1024px; min-height: 250px;">
+  </div>
+</div>
+        </main>
+        <footer class="tm-footer">
+               <section class="tm-footer__section-quick-links">
+        <strong class="tm-footer__headline tm-footer__headline--large">
+            Быстрые ссылки        </strong>
+        <div class="tm-footer__link-wrapper">
+            <a href="/spieler-statistik/wertvollstespieler/marktwertetop"
+               onclick="tmEvent('footer', 'quick_links', '/spieler-statistik/wertvollstespieler')"
+               class="tm-footer__link tm-footer__link--arrow"
+            >
+                Самые дорогие игроки в мире            </a>
+            <a href="/statistik/neuestetransfers"
+                onclick="tmEvent('footer', 'quick_links', '/statistik/neuestetransfers')"
+               class="tm-footer__link tm-footer__link--arrow"
+            >
+                Последние трансферы            </a>
+            <a href="/geruechte/aktuellegeruechte/statistik"
+                onclick="tmEvent('footer', 'quick_links', '/statistik/aktuellegeruechte')"
+               class="tm-footer__link tm-footer__link--arrow"
+            >
+                Последние слухи            </a>
+            <a href="/spieler-statistik/marktwertaenderungen/marktwertetop"
+                onclick="tmEvent('footer', 'quick_links', '/spieler-statistik/marktwertaenderungen/marktwertetop')"
+               class="tm-footer__link tm-footer__link--arrow"
+            >
+                Последние обновления стоимостей            </a>
+            <a href="/statistik/weltrangliste"
+                onclick="tmEvent('footer', 'quick_links', '/statistik/weltrangliste')"
+               class="tm-footer__link tm-footer__link--arrow"
+            >
+                Мировой рейтинг FIFA            </a>
+                    </div>
+    </section>
+                <section class="tm-footer__section-involved">
+            <strong class="tm-footer__headline tm-footer__headline--large">
+                Примите участие            </strong>
+            <div class="tm-footer__link-wrapper">
+                <a href="/intern/paten"
+                    onclick="tmEvent('footer', 'be_involved', 'mods_data_scouts')"
+                   class="tm-footer__link tm-footer__link--arrow"
+                >
+                    Модераторы и скауты данных                </a>
+                <a href="/profil/bewerbung"
+                    onclick="tmEvent('footer', 'be_involved', 'apply_mod_datascout')"
+                   class="tm-footer__link tm-footer__link--arrow"
+                >
+                    Стать модератором или скаутом данных                </a>
+                <a href="/intern/elfGebote"
+                    onclick="tmEvent('footer', 'be_involved', '11_commandments')"
+                   class="tm-footer__link tm-footer__link--arrow"
+                >
+                    11 заповедей                </a>
+                <a href="/intern/fehlermelden"
+                    onclick="tmEvent('footer', 'be_involved', 'found_mistake')"
+                   class="tm-footer__link tm-footer__link--arrow"
+                >
+                    Сообщить об ошибке                </a>
+            </div>
+        </section>
+        <section class="tm-footer__section-career">
+            <strong class="tm-footer__headline tm-footer__headline--large">
+                Карьера            </strong>
+            <div class="tm-footer__link-wrapper">
+                                <a href="/intern/tmteam"
+                   class="tm-footer__link tm-footer__link--arrow"
+                   onclick="tmEvent('footer', 'career', 'contact')"
+                >
+                    Контактная информация                </a>
+            </div>
+        </section>
+        <section class="tm-footer__section-about">
+            <strong class="tm-footer__headline tm-footer__headline--large">
+                О нас            </strong>
+            <div class="tm-footer__link-wrapper">
+                <a href="/intern/tmteam"
+                   onclick="tmEvent('footer', 'about_us', 'tm_team')"
+                   class="tm-footer__link tm-footer__link--arrow"
+                >
+                    Команда ТМ                </a>
+                <a href="/intern/faq"
+                   onclick="tmEvent('footer', 'about_us', 'faq')"
+                   class="tm-footer__link tm-footer__link--arrow"
+                >
+                    ЧАСТО ЗАДАВАЕМЫЕ ВОПРОСЫ                </a>
+            </div>
+        </section>
+            <section class="tm-footer__section-social">
+        <strong class="tm-footer__headline
+            ">
+            Социальные сети        </strong>
+        <div class="tm-footer__social-wrapper">
+                        <a href="https://instagram.com/transfermarkt_mir_official"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'instagram')"
+                >
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/instaRebrush.svg"
+                         alt="instagram"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://www.facebook.com/transfermarkt.global"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'facebook')">
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/fbRebrush.svg"
+                         alt="facebook"
+                         width="25"
+                         height="25"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://www.whatsapp.com/channel/0029Va6Kevx47XeF0gE99J35"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'whatsapp')"
+                >
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/whatsappRebrush.svg"
+                         alt="whatsapp"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://twitter.com/TMuk_news"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'x')">
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/twitter_rebrush.svg"
+                         alt="x"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://www.threads.net/@transfermarkt_official"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'threads')"
+                >
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/threadsRebrush.svg"
+                         alt="threads"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://www.tiktok.com/@transfermarkt"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'tiktok')"
+                >
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/tiktokRebrush.svg"
+                         alt="tiktok"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://www.youtube.com/@TransfermarktEnglish"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'youtube')"
+                >
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/RebrushYoutube.svg"
+                         alt="youtube"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                <a href="https://t.me/transfermarktru"
+                   target="_blank"
+                   class="tm-footer__link-social"
+                   onclick="tmEvent('footer', 'social_media', 'telegram')">
+                    <img src="https://tmsi.akamaized.net/icons/socialMedia/telegramRebrush.svg"
+                         alt="x"
+                         width="28"
+                         height="28"
+                         class="tm-footer__icon-social"
+                    >
+                </a>
+                        </div>
+    </section>
+                </footer>
+                <div id="menue_overlay"></div>
+    </div>
+    <section class="tm-footer__mobile tm-footer__transfermarkt-info">
+        <section class="tm-footer__section-desktop-width">
+                            <section class="tm-footer__section-company-links">
+                    <span class="tm-footer__headline tm-footer__headline--medium">
+                        Transfermarkt Company Projects                    </span>
+                    <div class="tm-footer__project-wrapper">
+                        <a href="/wahretabelle"
+                           onclick="tmEvent('footer', 'projects', 'wahretabelle')"
+                           class="tm-footer__link"
+                        >
+                            Wahretabelle                        </a>
+                        <a href="https://www.soccerdonna.de/"
+                           onclick="tmEvent('footer', 'projects', 'soccerdonna')"
+                           class="tm-footer__link"
+                        >
+                            SoccerDonna.de                        </a>
+                        <a href="https://scoutastic.com/de/"
+                           onclick="tmEvent('footer', 'projects', 'scoutastic')"
+                           class="tm-footer__link"
+                        >
+                            Scoutastic.com                        </a>
+                    </div>
+                </section>
+                        <section class="tm-footer__section-company-infos">
+                <span class="tm-footer__headline tm-footer__headline--medium">&copy; Transfermarkt <span id="currentYear">2026</span></span>
+                <div class="tm-footer__company-wrapper">
+                    <a
+                    href="/intern/impressum"
+                    class="tm-footer__link tm-footer__link--blue"
+                    onclick="tmEvent('footer', 'officials', 'impressum')"
+                    >
+                        О проекте                    </a>
+                    <a
+                        href="/intern/web/datenschutz"
+                        class="tm-footer__link tm-footer__link--blue"
+                        onclick="tmEvent('footer', 'officials', 'data_protection')"
+                        >
+                        Обеспечение защиты данных                    </a>
+                    <a
+                        href="javascript:void(0)"
+                        class="cmp-link tm-footer__link tm-footer__link--blue"
+                        onclick="tmEvent('footer', 'officials', 'privacy')"
+                    >
+                        Конфиденциальность                    </a>
+                    <a
+                        href="javascript:void(0)"
+                        class="revoke-tracking tm-footer__link tm-footer__link--blue"
+                        onclick="tmEvent('footer', 'officials', 'tracking_revocation')"
+                    >
+                        Прекратить отслеживание                    </a>
+                    <a
+                        href="/intern/anb"
+                        class="tm-footer__link tm-footer__link--blue"
+                        onclick="tmEvent('footer', 'officials', 'general_conduct_of_use')"
+                        >
+                        Политика сайта                    </a>
+                                    </div>
+            </section>
+        </section>
+    </section>
+    <script type="text/javascript">
+	if(typeof(adet) == "boolean" && adet == false){
+		img_src="/static/singlepictures/jk99hhfsdh209nbnkjldgh90sghfsdlk";
+	} else {
+		img_src="/static/singlepictures/jku90whjlkjbwbta1g4b8h89fh8sgh8d";
+	}
+	var elem = document.createElement("img");
+	document.body.appendChild(elem);
+	elem.src = img_src;
+</script>
+
+    <tm-consent type="adition" no-checkbox embed="PHNjcmlwdCBzcmM9Imh0dHBzOi8vY3JlYXRpdmUtY2RuLm9kZHNzZXJ2ZS5jb20vbG9hZGVyLmpzP3B1Ymxpc2hlcj10bSIgYXN5bmM9ImFzeW5jIj48L3NjcmlwdD4="></tm-consent>    
+        <tm-modal id="tm-modal-revoke-tracking" additionalClose="Закрыть">
+        <div class="tm-modal__headline">Прекратить отслеживание</div>
+        <p class="tm-modal__text">Вы успешно отозвали свое согласие на использование Transfermarkt с отслеживанием и файлами cookie. Теперь вы можете выбирать между подпиской на Contentpass и использованием персонализированной рекламы, файлов cookie и отслеживания.</p>
+    </tm-modal>
+        
+
+<tm-consent type="googleadvertising" no-checkbox embed="PHNjcmlwdCAgc3JjPSJodHRwczovL3NlY3VyZXB1YmFkcy5nLmRvdWJsZWNsaWNrLm5ldC90YWcvanMvZ3B0LmpzIiBhc3luYz0iYXN5bmMiPjwvc2NyaXB0Pg=="></tm-consent>
+<tm-consent type="googleadvertising" no-checkbox embed="PHNjcmlwdCAgc3JjPSJodHRwczovL3Rtc2kuYWthbWFpemVkLm5ldC9qYXZhc2NyaXB0L3ByZWJpZC0xMS40Ni4wLTI2MTIwMi5qcyIgYXN5bmM9ImFzeW5jIj48L3NjcmlwdD4="></tm-consent>
+<tm-consent type="googleadvertising" no-checkbox embed="PHNjcmlwdCAgc3JjPSJodHRwczovL3Rtc2kuYWthbWFpemVkLm5ldC9qcy9hZC1zZXR1cC9wcmViaWQvc2NyaXB0cy93b3JsZC5qcyIgYXN5bmM9ImFzeW5jIj48L3NjcmlwdD4="></tm-consent>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/subnavigation/bundle.js"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/assets/aa69c6e9c51f1e811847082c63633956/gridview/jquery.yiigridview.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/custom/tm-cross-domain-link.min.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/custom/vendors.min.js?lm=1798459342"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/domain-switcher/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/quick-select-bar/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/userbox/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/live-match-count/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/modal/bundle.js"></script>
+<script type="text/javascript" src="https://tmsi.akamaized.net/js/svelte-components/hint/bundle.js"></script>
+<script type="text/javascript" src="https://tmssl.akamaized.net/js/custom/tm-skyscraper.min.js?lm=1798459342"></script>
+<script type="text/javascript">
+/*<![CDATA[*/
+	var loginUrl='/profil/login';
+	var onlyDE = '';
+	var onlyMobile = '';
+	var onlyTablet = '';
+	var getUserID = '';
+
+jQuery(function($) {
+jQuery('#yw1').yiiGridView({'ajaxUpdate':['yw1'],'ajaxVar':'ajax','pagerClass':'pager','loadingClass':'grid\x2Dview\x2Dloading','filterClass':'filters','tableClass':'items','selectableRows':1,'enableHistory':false,'updateSelector':'\x7Bpage\x7D,\x20\x7Bsort\x7D','filterSelector':'\x7Bfilter\x7D','afterAjaxUpdate':function() {window.LazyLoadInstance.update(); tmTrackingAndAds();  trackLinks();  document.dispatchEvent(new CustomEvent("tmInitTooltip"));}});
+});
+/*]]>*/
+</script>
+</body>
+
+</html>
